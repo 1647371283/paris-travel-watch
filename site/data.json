@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:48:56Z",
+  "generatedAt": "2026-12-18T21:44:07Z",
   "trip": {
     "startDate": "2026-11-03",
     "endDate": "2026-11-09",
@@ -9,7 +9,7 @@
     "startDate": "2026-11-03",
     "endDate": "2026-11-09",
     "focusDate": "2026-11-05",
-    "updatedAt": "2026-12-18T17:48:56Z",
+    "updatedAt": "2026-12-18T21:44:07Z",
     "priority": "集体游行/罢工优先；每天同时检查交通和景点/场馆影响",
     "days": [
       {
@@ -37,8 +37,8 @@
               "id": "police",
               "label": "警方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:57Z",
-              "lastSuccessAt": "2026-12-18T17:48:57Z",
+              "checkedAt": "2026-12-18T21:44:07Z",
+              "lastSuccessAt": "2026-12-18T21:44:07Z",
               "itemCount": 12,
               "error": ""
             },
@@ -46,8 +46,8 @@
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -55,8 +55,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 12,
               "error": ""
             },
@@ -64,8 +64,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 2,
               "error": ""
             }
@@ -75,8 +75,8 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -84,8 +84,8 @@
               "id": "action_impacts",
               "label": "交通运营影响信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -95,8 +95,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:49:00Z",
-              "lastSuccessAt": "2026-12-18T17:49:00Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -128,8 +128,8 @@
               "id": "police",
               "label": "警方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:57Z",
-              "lastSuccessAt": "2026-12-18T17:48:57Z",
+              "checkedAt": "2026-12-18T21:44:07Z",
+              "lastSuccessAt": "2026-12-18T21:44:07Z",
               "itemCount": 12,
               "error": ""
             },
@@ -137,8 +137,8 @@
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -146,8 +146,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 12,
               "error": ""
             },
@@ -155,8 +155,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 2,
               "error": ""
             }
@@ -166,8 +166,8 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -175,8 +175,8 @@
               "id": "action_impacts",
               "label": "交通运营影响信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -186,8 +186,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:49:00Z",
-              "lastSuccessAt": "2026-12-18T17:49:00Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -219,8 +219,8 @@
               "id": "police",
               "label": "警方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:57Z",
-              "lastSuccessAt": "2026-12-18T17:48:57Z",
+              "checkedAt": "2026-12-18T21:44:07Z",
+              "lastSuccessAt": "2026-12-18T21:44:07Z",
               "itemCount": 12,
               "error": ""
             },
@@ -228,8 +228,8 @@
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -237,8 +237,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 12,
               "error": ""
             },
@@ -246,8 +246,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 2,
               "error": ""
             }
@@ -257,8 +257,8 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -266,8 +266,8 @@
               "id": "action_impacts",
               "label": "交通运营影响信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -277,8 +277,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:49:00Z",
-              "lastSuccessAt": "2026-12-18T17:49:00Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -310,8 +310,8 @@
               "id": "police",
               "label": "警方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:57Z",
-              "lastSuccessAt": "2026-12-18T17:48:57Z",
+              "checkedAt": "2026-12-18T21:44:07Z",
+              "lastSuccessAt": "2026-12-18T21:44:07Z",
               "itemCount": 12,
               "error": ""
             },
@@ -319,8 +319,8 @@
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -328,8 +328,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 12,
               "error": ""
             },
@@ -337,8 +337,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 2,
               "error": ""
             }
@@ -348,8 +348,8 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -357,8 +357,8 @@
               "id": "action_impacts",
               "label": "交通运营影响信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -368,8 +368,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:49:00Z",
-              "lastSuccessAt": "2026-12-18T17:49:00Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -401,8 +401,8 @@
               "id": "police",
               "label": "警方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:57Z",
-              "lastSuccessAt": "2026-12-18T17:48:57Z",
+              "checkedAt": "2026-12-18T21:44:07Z",
+              "lastSuccessAt": "2026-12-18T21:44:07Z",
               "itemCount": 12,
               "error": ""
             },
@@ -410,8 +410,8 @@
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -419,8 +419,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 12,
               "error": ""
             },
@@ -428,8 +428,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 2,
               "error": ""
             }
@@ -439,8 +439,8 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -448,8 +448,8 @@
               "id": "action_impacts",
               "label": "交通运营影响信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -459,8 +459,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:49:00Z",
-              "lastSuccessAt": "2026-12-18T17:49:00Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -492,8 +492,8 @@
               "id": "police",
               "label": "警方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:57Z",
-              "lastSuccessAt": "2026-12-18T17:48:57Z",
+              "checkedAt": "2026-12-18T21:44:07Z",
+              "lastSuccessAt": "2026-12-18T21:44:07Z",
               "itemCount": 12,
               "error": ""
             },
@@ -501,8 +501,8 @@
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -510,8 +510,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 12,
               "error": ""
             },
@@ -519,8 +519,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 2,
               "error": ""
             }
@@ -530,8 +530,8 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -539,8 +539,8 @@
               "id": "action_impacts",
               "label": "交通运营影响信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -550,8 +550,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:49:00Z",
-              "lastSuccessAt": "2026-12-18T17:49:00Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -583,8 +583,8 @@
               "id": "police",
               "label": "警方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:57Z",
-              "lastSuccessAt": "2026-12-18T17:48:57Z",
+              "checkedAt": "2026-12-18T21:44:07Z",
+              "lastSuccessAt": "2026-12-18T21:44:07Z",
               "itemCount": 12,
               "error": ""
             },
@@ -592,8 +592,8 @@
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -601,8 +601,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 12,
               "error": ""
             },
@@ -610,8 +610,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:09Z",
+              "lastSuccessAt": "2026-12-18T21:44:09Z",
               "itemCount": 2,
               "error": ""
             }
@@ -621,8 +621,8 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:58Z",
-              "lastSuccessAt": "2026-12-18T17:48:58Z",
+              "checkedAt": "2026-12-18T21:44:08Z",
+              "lastSuccessAt": "2026-12-18T21:44:08Z",
               "itemCount": 12,
               "error": ""
             },
@@ -630,8 +630,8 @@
               "id": "action_impacts",
               "label": "交通运营影响信息",
               "ok": true,
-              "checkedAt": "2026-12-18T17:48:59Z",
-              "lastSuccessAt": "2026-12-18T17:48:59Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -641,8 +641,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2026-12-18T17:49:00Z",
-              "lastSuccessAt": "2026-12-18T17:49:00Z",
+              "checkedAt": "2026-12-18T21:44:10Z",
+              "lastSuccessAt": "2026-12-18T21:44:10Z",
               "itemCount": 12,
               "error": ""
             }
@@ -792,7 +792,7 @@
         }
       ],
       "ok": true,
-      "checkedAt": "2026-12-18T17:48:57Z",
+      "checkedAt": "2026-12-18T21:44:07Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
@@ -834,6 +834,17 @@
           "publisherDomainMatchesOfficial": true
         },
         {
+          "id": "CBMitARBVV95cUxNTXhUbWZaZmx6VmdOTHpIVlhadURsV256VjRtNnpJNHZGckhKQXlZSll1UVBvVi1KN19ibFJ4dXlDQjhScXFkRm9maW1Qd013VGhtaXFSUmRQblJJcHUxeWt6Vmd4YVJXQXlZRGlSU1JDbjRkZGxqQXlMMFNXSzVZYkFzeEJJWVJOWFBFeF8wc3AxSmNPNnhqWEFSQ3dtRTNzdElMa2xHWGlFRjI5UlcxcnRiX245SmR4UEdxclN5WlAza2VMbUZsemhqZ1FFMjljWFFMN0FXREZwNzFWUllTQUZfa1RqcHNlWXdkZDRPRlN3UnBTWEVacnpiM19TVjA2U2NLQ3ZtNm15UmkzTkp2bWJHeW83amZ4WFlucW1nVVFfbk9PZFdMVV9vOFFfMDM0SUs2dXlPMEsyRTlqU3BZanpTdHFpWVlWbHZFRHFfNUhhUEhlRFhUdXo1V082Um1DXzdWZkFYYVRwek1BSF9iSjhvQnVxQnBrMnlXcGNqcjRkOGoxZjlBMUs5TENYdlNTdTlXQXNQLVNBT1I0a1pJcWhRNDVoMy1RYVR5aUR6dmlxU2FtYTlCWUxVbXR2X1RFaU9Id1V1ak5Xb1ZLSm5uZ3gtQVpaaXlmQnlKazRuVkdXY19JVkx6UWYyUndmak1vbWlJY3ktQmsyb2lCZWZ4ZUlvei1BLUowVkpscUx3bzZlUk01dXpDZ2NmY2d3eWhqT09JOW14b2pmWUJRZEdsZnlibzU",
+          "title": "Paris Montparnasse - tracking.bonjour-ratp.fr",
+          "description": "Paris Montparnasse tracking.bonjour-ratp.fr",
+          "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxNTXhUbWZaZmx6VmdOTHpIVlhadURsV256VjRtNnpJNHZGckhKQXlZSll1UVBvVi1KN19ibFJ4dXlDQjhScXFkRm9maW1Qd013VGhtaXFSUmRQblJJcHUxeWt6Vmd4YVJXQXlZRGlSU1JDbjRkZGxqQXlMMFNXSzVZYkFzeEJJWVJOWFBFeF8wc3AxSmNPNnhqWEFSQ3dtRTNzdElMa2xHWGlFRjI5UlcxcnRiX245SmR4UEdxclN5WlAza2VMbUZsemhqZ1FFMjljWFFMN0FXREZwNzFWUllTQUZfa1RqcHNlWXdkZDRPRlN3UnBTWEVacnpiM19TVjA2U2NLQ3ZtNm15UmkzTkp2bWJHeW83amZ4WFlucW1nVVFfbk9PZFdMVV9vOFFfMDM0SUs2dXlPMEsyRTlqU3BZanpTdHFpWVlWbHZFRHFfNUhhUEhlRFhUdXo1V082Um1DXzdWZkFYYVRwek1BSF9iSjhvQnVxQnBrMnlXcGNqcjRkOGoxZjlBMUs5TENYdlNTdTlXQXNQLVNBT1I0a1pJcWhRNDVoMy1RYVR5aUR6dmlxU2FtYTlCWUxVbXR2X1RFaU9Id1V1ak5Xb1ZLSm5uZ3gtQVpaaXlmQnlKazRuVkdXY19JVkx6UWYyUndmak1vbWlJY3ktQmsyb2lCZWZ4ZUlvei1BLUowVkpscUx3bzZlUk01dXpDZ2NmY2d3eWhqT09JOW14b2pmWUJRZEdsZnlibzU?oc=5",
+          "source": "tracking.bonjour-ratp.fr",
+          "sourceHost": "tracking.bonjour-ratp.fr",
+          "publisherUrl": "https://tracking.bonjour-ratp.fr",
+          "publishedAt": "2022-10-04T12:01:57Z",
+          "publisherDomainMatchesOfficial": true
+        },
+        {
           "id": "CBMiTkFVX3lxTE93SHYwUldyUDBhTUVvalRRdkxlSjZOU19zRFNWcXo4NmdiUTFHQ3dpcTVjM0p4Y01SMThJbFVpNHAwUU9NYlIyM2RxR1Q1QQ",
           "title": "Île-de-France Mobilités | Transports en commun sur Paris, sa région - Île-de-France Mobilités",
           "description": "Île-de-France Mobilités | Transports en commun sur Paris, sa région Île-de-France Mobilités",
@@ -853,17 +864,6 @@
           "sourceHost": "www.transilien.com",
           "publisherUrl": "https://www.transilien.com",
           "publishedAt": "2021-04-14T13:15:47Z",
-          "publisherDomainMatchesOfficial": true
-        },
-        {
-          "id": "CBMiXkFVX3lxTE1RT3BLT3RWODdsQ2t5bG1kVW9kM0lhMDlkWkJQSXZVWFN3RWlyMlZ0UUdLQmZvalA4bXRqamJBekZTdHFWQllhbllnUVpCdS0xU3RlajJfMDViSk0xZ2c",
-          "title": "RER A - Transilien",
-          "description": "RER A Transilien",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RT3BLT3RWODdsQ2t5bG1kVW9kM0lhMDlkWkJQSXZVWFN3RWlyMlZ0UUdLQmZvalA4bXRqamJBekZTdHFWQllhbllnUVpCdS0xU3RlajJfMDViSk0xZ2c?oc=5",
-          "source": "Transilien",
-          "sourceHost": "www.transilien.com",
-          "publisherUrl": "https://www.transilien.com",
-          "publishedAt": "2021-04-16T05:15:11Z",
           "publisherDomainMatchesOfficial": true
         },
         {
@@ -934,7 +934,7 @@
         }
       ],
       "ok": true,
-      "checkedAt": "2026-12-18T17:48:58Z",
+      "checkedAt": "2026-12-18T21:44:08Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
@@ -950,7 +950,7 @@
           "source": "Les Voitures",
           "sourceHost": "lesvoitures.fr",
           "publisherUrl": "https://lesvoitures.fr",
-          "publishedAt": "2026-12-18T15:21:58Z",
+          "publishedAt": "2026-12-18T18:27:05Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -961,7 +961,18 @@
           "source": "Sortir à Paris",
           "sourceHost": "www.sortiraparis.com",
           "publisherUrl": "https://www.sortiraparis.com",
-          "publishedAt": "2026-12-18T16:44:51Z",
+          "publishedAt": "2026-12-18T19:57:22Z",
+          "publisherDomainMatchesOfficial": false
+        },
+        {
+          "id": "CBMixwFBVV95cUxPRkNTdTNwT3QxaEtDZXVRaXBhNWsxYW41WkRqdEtYd1hFQV81clZHeFI5Wnp2dHFwM2pyU3VwbnExZU1sekU4OHhwN3E4WHJtUElEQW40RHFnME5qSE5ucVJqRHNfSHdQclJXbFJzTXJ6ejlHWVNEUDVWUE81TGQ3WnMyQWhjeENIMmh5cUtKZFNwYms1R0VKX2RraHNpZVpjLUtrdkcxenhRWURwazBzcWFPZVhMemlKTFM2RXdrckdNYXRmbHZB",
+          "title": "Manifestation du samedi 19 décembre à Paris : quel parcours validé ? - Sortir à Paris",
+          "description": "Manifestation du samedi 19 décembre à Paris : quel parcours validé ? Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkNTdTNwT3QxaEtDZXVRaXBhNWsxYW41WkRqdEtYd1hFQV81clZHeFI5Wnp2dHFwM2pyU3VwbnExZU1sekU4OHhwN3E4WHJtUElEQW40RHFnME5qSE5ucVJqRHNfSHdQclJXbFJzTXJ6ejlHWVNEUDVWUE81TGQ3WnMyQWhjeENIMmh5cUtKZFNwYms1R0VKX2RraHNpZVpjLUtrdkcxenhRWURwazBzcWFPZVhMemlKTFM2RXdrckdNYXRmbHZB?oc=5",
+          "source": "Sortir à Paris",
+          "sourceHost": "www.sortiraparis.com",
+          "publisherUrl": "https://www.sortiraparis.com",
+          "publishedAt": "2026-12-18T20:42:46Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -1020,6 +1031,28 @@
           "publisherDomainMatchesOfficial": false
         },
         {
+          "id": "CBMizwFBVV95cUxOZmI2YWJSWTIyOENrckRIaVJQSlNLVk1TUDVpUWl3Ul9nMV9LOUthMkk3U0t4U09oUW1CVTFxTm1FVEd4MmEtT0dEbjRNcVVBbnhKc04tRW5BNGIwWGRXVlF3ZjV4aVBfMzRtaTZwS1U2OTIwVVVVQkU5TUJtWGtCVFZhYnR6aDhSenFwSjY1a254M0I1bEthVzRQb0d5YTNzVEdjZWp3VUpQcnJUM3gwVjRudEtZTjNSSW5MWDRMUkh4QXRFc043VTRVbzg0TGs",
+          "title": "\"Éteignons Bolloré\" : une manifestation devant les studios de CNEWS à Paris - Le Média",
+          "description": "\"Éteignons Bolloré\" : une manifestation devant les studios de CNEWS à Paris Le Média",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmI2YWJSWTIyOENrckRIaVJQSlNLVk1TUDVpUWl3Ul9nMV9LOUthMkk3U0t4U09oUW1CVTFxTm1FVEd4MmEtT0dEbjRNcVVBbnhKc04tRW5BNGIwWGRXVlF3ZjV4aVBfMzRtaTZwS1U2OTIwVVVVQkU5TUJtWGtCVFZhYnR6aDhSenFwSjY1a254M0I1bEthVzRQb0d5YTNzVEdjZWp3VUpQcnJUM3gwVjRudEtZTjNSSW5MWDRMUkh4QXRFc043VTRVbzg0TGs?oc=5",
+          "source": "Le Média",
+          "sourceHost": "www.lemediatv.fr",
+          "publisherUrl": "https://www.lemediatv.fr",
+          "publishedAt": "2026-12-12T07:00:00Z",
+          "publisherDomainMatchesOfficial": false
+        },
+        {
+          "id": "CBMi0gFBVV95cUxPa1h5ODFlQTZLZVF3MTJaZXljZVF3Y3J3UHdZN3ZRZ3RZOHFva21xZGVyNWQ4eEQxMTE3SERLZnF1UzNxa0IzRlhsSC1mZEhiNnNnT24xTFd5UGkyUlNiN1NWUUJ3U2xncHBjT0FLNUVHT3gtTlVRZmpkVURqSkNwR1FoNkNLWndOTmxhVGFQWVk1WjVZeVJLMW1TcTVLLUxZcERlMDlscVhodkxYMTVHbnlEQnV4VFdFTk5nZVBucmxOQlh3dHVGU3JkQjBfSy1DQVE",
+          "title": "Manifestation du 19 décembre à Paris : 21 stations de métro et RER fermées - Sortir à Paris",
+          "description": "Manifestation du 19 décembre à Paris : 21 stations de métro et RER fermées Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1h5ODFlQTZLZVF3MTJaZXljZVF3Y3J3UHdZN3ZRZ3RZOHFva21xZGVyNWQ4eEQxMTE3SERLZnF1UzNxa0IzRlhsSC1mZEhiNnNnT24xTFd5UGkyUlNiN1NWUUJ3U2xncHBjT0FLNUVHT3gtTlVRZmpkVURqSkNwR1FoNkNLWndOTmxhVGFQWVk1WjVZeVJLMW1TcTVLLUxZcERlMDlscVhodkxYMTVHbnlEQnV4VFdFTk5nZVBucmxOQlh3dHVGU3JkQjBfSy1DQVE?oc=5",
+          "source": "Sortir à Paris",
+          "sourceHost": "www.sortiraparis.com",
+          "publisherUrl": "https://www.sortiraparis.com",
+          "publishedAt": "2026-12-18T20:55:31Z",
+          "publisherDomainMatchesOfficial": false
+        },
+        {
           "id": "CBMi2gFBVV95cUxQM2NiSFJYb25mXy11dzQzdGlkdmJUbjFfanNnUXRtOGpjZWM1OHZ3Yk1UV0k2YVZ0V1pTc1JSaFNyTV93WUxfN1RONVVsU1l4aFZlb3hBMmhRT21fSDBHbHJPZnFVbGF4WlZVbVV3NzNiZEhOc2liRmJpNHNoOC0yR1MybEZoZUhZN1BfWTZTTkdOR0NuZzRlYlMwdlJLSDJmNlJBVWp5WWtHSE5odXpGRTJKYW5jMjVkeUVsZTRjWFVSS3ozOWhRcVM5bVZIUXNpS0FaTDUtOTFGdw",
           "title": "Grève à Roissy et Orly : le préavis est levé avant les départs de Noël, les infos - Sortir à Paris",
           "description": "Grève à Roissy et Orly : le préavis est levé avant les départs de Noël, les infos Sortir à Paris",
@@ -1028,28 +1061,6 @@
           "sourceHost": "www.sortiraparis.com",
           "publisherUrl": "https://www.sortiraparis.com",
           "publishedAt": "2026-12-17T08:00:00Z",
-          "publisherDomainMatchesOfficial": false
-        },
-        {
-          "id": "CBMimgFBVV95cUxNZF9aaTFDdkhQYkUxaFBMWkxRTWx0aUx1M09JNkl2UGVCYXJsbHQ0ZGl3VERyWjlhX2x5RWlwU0tTTW96RTNCVzNaVmhaSTNwdVR3WS1oTGFZeXB6T1h6NGZUU09KRWktZVU0dkV4enR6Qkc4WVl1Y20xYl9IeEJWLS1pLVFCWEFfUWYxNlhmMnFGVm5MZndJb0Fn",
-          "title": "Grève décembre 2026 : Roissy et Orly concernés avant Noël - infostourisme.com",
-          "description": "Grève décembre 2026 : Roissy et Orly concernés avant Noël infostourisme.com",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZF9aaTFDdkhQYkUxaFBMWkxRTWx0aUx1M09JNkl2UGVCYXJsbHQ0ZGl3VERyWjlhX2x5RWlwU0tTTW96RTNCVzNaVmhaSTNwdVR3WS1oTGFZeXB6T1h6NGZUU09KRWktZVU0dkV4enR6Qkc4WVl1Y20xYl9IeEJWLS1pLVFCWEFfUWYxNlhmMnFGVm5MZndJb0Fn?oc=5",
-          "source": "infostourisme.com",
-          "sourceHost": "infostourisme.com",
-          "publisherUrl": "https://infostourisme.com",
-          "publishedAt": "2026-12-03T08:00:00Z",
-          "publisherDomainMatchesOfficial": false
-        },
-        {
-          "id": "CBMiqwFBVV95cUxPQ0VhZVhBX1FCVTJxVnBzSm9RNUJ2R3ZhUDlMcEtMYnFYaEg4NUpKbWpNYXlwTk1tV2tSWXlzWW1NajdGOUNmRUtqRklpNTFZWnNlTXRpZlVUaEo3amFvcUNHMUZIdURXa21WN28wOWFaQmNJU2ZXS3JwcWxFMHJvZURZUF9ZYVVxQWgzSFNqWDE3dEJoUmRYRTNjd2V4ZUE2Y1huUDhLRGpnY1E",
-          "title": "Grève du 1er décembre 2026 : cantine, garderie ou crèche fermée, faut-il payer et comment se faire rembourser - Reda KOHEN",
-          "description": "Grève du 1er décembre 2026 : cantine, garderie ou crèche fermée, faut-il payer et comment se faire rembourser Reda KOHEN",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0VhZVhBX1FCVTJxVnBzSm9RNUJ2R3ZhUDlMcEtMYnFYaEg4NUpKbWpNYXlwTk1tV2tSWXlzWW1NajdGOUNmRUtqRklpNTFZWnNlTXRpZlVUaEo3amFvcUNHMUZIdURXa21WN28wOWFaQmNJU2ZXS3JwcWxFMHJvZURZUF9ZYVVxQWgzSFNqWDE3dEJoUmRYRTNjd2V4ZUE2Y1huUDhLRGpnY1E?oc=5",
-          "source": "Reda KOHEN",
-          "sourceHost": "kohenavocats.fr",
-          "publisherUrl": "https://kohenavocats.fr",
-          "publishedAt": "2026-12-01T08:00:00Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -1062,21 +1073,10 @@
           "publisherUrl": "https://www.sortiraparis.com",
           "publishedAt": "2026-12-17T18:17:50Z",
           "publisherDomainMatchesOfficial": false
-        },
-        {
-          "id": "CBMivwFBVV95cUxNRkl6ZVFrclBsZUlrVmtKYzE5SktxUDVYQjZKVzJPZ25xRDNOZlJqMjJ4TlEyUmtyTmlnMDRHcGFtWFh2NXRzc05ReVdweElIekdBeTY1Y0ZuVkdjR2liQVNQdlJVWHZjVGhoaVR5NWk5aFZFOWEydDlRRS01WXNkQWtId3ZOODJEWG40NzFPNkNXTDZuOGlaRU5CaGJnZTJqR1NsRWNnT0psbzlmLVVCbjI1N094bTZjMnZhVktIYw",
-          "title": "Grève à Roissy et Orly du 17 au 20 décembre 2026 : les infos - Sortir à Paris",
-          "description": "Grève à Roissy et Orly du 17 au 20 décembre 2026 : les infos Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRkl6ZVFrclBsZUlrVmtKYzE5SktxUDVYQjZKVzJPZ25xRDNOZlJqMjJ4TlEyUmtyTmlnMDRHcGFtWFh2NXRzc05ReVdweElIekdBeTY1Y0ZuVkdjR2liQVNQdlJVWHZjVGhoaVR5NWk5aFZFOWEydDlRRS01WXNkQWtId3ZOODJEWG40NzFPNkNXTDZuOGlaRU5CaGJnZTJqR1NsRWNnT0psbzlmLVVCbjI1N094bTZjMnZhVktIYw?oc=5",
-          "source": "Sortir à Paris",
-          "sourceHost": "www.sortiraparis.com",
-          "publisherUrl": "https://www.sortiraparis.com",
-          "publishedAt": "2026-12-14T08:00:00Z",
-          "publisherDomainMatchesOfficial": false
         }
       ],
       "ok": true,
-      "checkedAt": "2026-12-18T17:48:58Z",
+      "checkedAt": "2026-12-18T21:44:08Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
@@ -1092,7 +1092,7 @@
           "source": "Les Voitures",
           "sourceHost": "lesvoitures.fr",
           "publisherUrl": "https://lesvoitures.fr",
-          "publishedAt": "2026-12-18T15:21:58Z",
+          "publishedAt": "2026-12-18T18:27:05Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -1103,7 +1103,7 @@
           "source": "Sortir à Paris",
           "sourceHost": "www.sortiraparis.com",
           "publisherUrl": "https://www.sortiraparis.com",
-          "publishedAt": "2026-12-18T16:44:51Z",
+          "publishedAt": "2026-12-18T19:57:22Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -1115,6 +1115,17 @@
           "sourceHost": "www.lemonde.fr",
           "publisherUrl": "https://www.lemonde.fr",
           "publishedAt": "2026-12-17T12:49:00Z",
+          "publisherDomainMatchesOfficial": false
+        },
+        {
+          "id": "CBMib0FVX3lxTE81OGUxLXFxWDhVUTZ3ZHZXUTBzbnNrQ2VGUE9Qai05WHBIdXRILVBGbmdtcDU5NUNrM0FfWHdkTHlLdnRYaUtlckkxdnR5ZzJ0bjhCQ0w2M0ZiOS1LRFpxOWI3cFYxaUhVeU8wUE9EYw",
+          "title": "Grève ADP du 17 au 20 décembre levée : vols, RER, plan B - Pixidia",
+          "description": "Grève ADP du 17 au 20 décembre levée : vols, RER, plan B Pixidia",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81OGUxLXFxWDhVUTZ3ZHZXUTBzbnNrQ2VGUE9Qai05WHBIdXRILVBGbmdtcDU5NUNrM0FfWHdkTHlLdnRYaUtlckkxdnR5ZzJ0bjhCQ0w2M0ZiOS1LRFpxOWI3cFYxaUhVeU8wUE9EYw?oc=5",
+          "source": "Pixidia",
+          "sourceHost": "pixidia.com",
+          "publisherUrl": "https://pixidia.com",
+          "publishedAt": "2026-12-18T17:20:54Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -1140,25 +1151,14 @@
           "publisherDomainMatchesOfficial": false
         },
         {
-          "id": "CBMiW0FVX3lxTE1fbWRSd3JvZzdVcG1kWUJ5ejhuTC1OWmdZbmRYUEs2ZHpnSmkwaU04dC1FQWJwT0pwSzVKczV3SmNoclppWUhjOGh5ZTd4aVBPWXhreXN2OVJDSHM",
-          "title": "Grève Air France décembre 2026 : préavis levés, vos droits - Pixidia",
-          "description": "Grève Air France décembre 2026 : préavis levés, vos droits Pixidia",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fbWRSd3JvZzdVcG1kWUJ5ejhuTC1OWmdZbmRYUEs2ZHpnSmkwaU04dC1FQWJwT0pwSzVKczV3SmNoclppWUhjOGh5ZTd4aVBPWXhreXN2OVJDSHM?oc=5",
-          "source": "Pixidia",
-          "sourceHost": "pixidia.com",
-          "publisherUrl": "https://pixidia.com",
-          "publishedAt": "2026-12-18T03:53:47Z",
-          "publisherDomainMatchesOfficial": false
-        },
-        {
-          "id": "CBMivgFBVV95cUxNVy1GeFllU0tULUkxblJRaWI2MFBtbzJRamt6N181OHBRSllrbVdGN0hDSU8wLXJyaUI5eGpkdklWUWJTa1kzQXlaWGNva1QyTmdENWpYcFNTSUs5SFczTVV5dDdmM1JQbWdiT0E0YnM0VXNxR0VvOHFkSmFjeEtkODB0Yl8zSTU3b2xWaFR4d283TXViUGIzb0lzTGdqUlNxQmo3dTNFSFU5OWlNbGNRSG5kNHdEbjc5Z01oVDJn",
-          "title": "Manifestation du samedi 19 décembre à Paris : quel parcours ? - Sortir à Paris",
-          "description": "Manifestation du samedi 19 décembre à Paris : quel parcours ? Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVy1GeFllU0tULUkxblJRaWI2MFBtbzJRamt6N181OHBRSllrbVdGN0hDSU8wLXJyaUI5eGpkdklWUWJTa1kzQXlaWGNva1QyTmdENWpYcFNTSUs5SFczTVV5dDdmM1JQbWdiT0E0YnM0VXNxR0VvOHFkSmFjeEtkODB0Yl8zSTU3b2xWaFR4d283TXViUGIzb0lzTGdqUlNxQmo3dTNFSFU5OWlNbGNRSG5kNHdEbjc5Z01oVDJn?oc=5",
+          "id": "CBMixwFBVV95cUxPRkNTdTNwT3QxaEtDZXVRaXBhNWsxYW41WkRqdEtYd1hFQV81clZHeFI5Wnp2dHFwM2pyU3VwbnExZU1sekU4OHhwN3E4WHJtUElEQW40RHFnME5qSE5ucVJqRHNfSHdQclJXbFJzTXJ6ejlHWVNEUDVWUE81TGQ3WnMyQWhjeENIMmh5cUtKZFNwYms1R0VKX2RraHNpZVpjLUtrdkcxenhRWURwazBzcWFPZVhMemlKTFM2RXdrckdNYXRmbHZB",
+          "title": "Manifestation du samedi 19 décembre à Paris : quel parcours validé ? - Sortir à Paris",
+          "description": "Manifestation du samedi 19 décembre à Paris : quel parcours validé ? Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkNTdTNwT3QxaEtDZXVRaXBhNWsxYW41WkRqdEtYd1hFQV81clZHeFI5Wnp2dHFwM2pyU3VwbnExZU1sekU4OHhwN3E4WHJtUElEQW40RHFnME5qSE5ucVJqRHNfSHdQclJXbFJzTXJ6ejlHWVNEUDVWUE81TGQ3WnMyQWhjeENIMmh5cUtKZFNwYms1R0VKX2RraHNpZVpjLUtrdkcxenhRWURwazBzcWFPZVhMemlKTFM2RXdrckdNYXRmbHZB?oc=5",
           "source": "Sortir à Paris",
           "sourceHost": "www.sortiraparis.com",
           "publisherUrl": "https://www.sortiraparis.com",
-          "publishedAt": "2026-12-17T18:17:50Z",
+          "publishedAt": "2026-12-18T20:42:46Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -1173,14 +1173,25 @@
           "publisherDomainMatchesOfficial": false
         },
         {
-          "id": "CBMi9AFBVV95cUxQd1dQcldLbERaVG1waERPbFV2MnRMVzdYS2pCZVpqbWN5a2M4TEt2SjY5enhNalJvZzdRdllrZmUyemhDSkFDNmNmbGpQX3dFZ0xvQ0FMYnBSeE5tWWE1MUZXQlUyS2YtT002eElVOXpTRFh1Z3ZrWG43bEh3WEhYOEljWlFNWm16aGloVzBEZlZ4UUFtcHNSbEc2WjMtZjBSYm1RM3kyRy1XS2RGcVI5MUgzc2tMR01MelJRTThXWE1KbzlWUnh5ekltTHZvMXJnd0JIWDlBMS05eC1oa291Y3Y3RTlDaHJYaHFXRk1tTDRKX3ZU",
-          "title": "Grève du 1er décembre : au moins 48 000 manifestants dans toute la France... La mobilisation moins suivie ? - Linternaute.com",
-          "description": "Grève du 1er décembre : au moins 48 000 manifestants dans toute la France... La mobilisation moins suivie ? Linternaute.com",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQd1dQcldLbERaVG1waERPbFV2MnRMVzdYS2pCZVpqbWN5a2M4TEt2SjY5enhNalJvZzdRdllrZmUyemhDSkFDNmNmbGpQX3dFZ0xvQ0FMYnBSeE5tWWE1MUZXQlUyS2YtT002eElVOXpTRFh1Z3ZrWG43bEh3WEhYOEljWlFNWm16aGloVzBEZlZ4UUFtcHNSbEc2WjMtZjBSYm1RM3kyRy1XS2RGcVI5MUgzc2tMR01MelJRTThXWE1KbzlWUnh5ekltTHZvMXJnd0JIWDlBMS05eC1oa291Y3Y3RTlDaHJYaHFXRk1tTDRKX3ZU?oc=5",
-          "source": "Linternaute.com",
-          "sourceHost": "www.linternaute.com",
-          "publisherUrl": "https://www.linternaute.com",
-          "publishedAt": "2026-12-01T08:00:00Z",
+          "id": "CBMiW0FVX3lxTE1fbWRSd3JvZzdVcG1kWUJ5ejhuTC1OWmdZbmRYUEs2ZHpnSmkwaU04dC1FQWJwT0pwSzVKczV3SmNoclppWUhjOGh5ZTd4aVBPWXhreXN2OVJDSHM",
+          "title": "Grève Air France décembre 2026 : préavis levés, vos droits - Pixidia",
+          "description": "Grève Air France décembre 2026 : préavis levés, vos droits Pixidia",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fbWRSd3JvZzdVcG1kWUJ5ejhuTC1OWmdZbmRYUEs2ZHpnSmkwaU04dC1FQWJwT0pwSzVKczV3SmNoclppWUhjOGh5ZTd4aVBPWXhreXN2OVJDSHM?oc=5",
+          "source": "Pixidia",
+          "sourceHost": "pixidia.com",
+          "publisherUrl": "https://pixidia.com",
+          "publishedAt": "2026-12-17T08:00:00Z",
+          "publisherDomainMatchesOfficial": false
+        },
+        {
+          "id": "CBMivgFBVV95cUxNVy1GeFllU0tULUkxblJRaWI2MFBtbzJRamt6N181OHBRSllrbVdGN0hDSU8wLXJyaUI5eGpkdklWUWJTa1kzQXlaWGNva1QyTmdENWpYcFNTSUs5SFczTVV5dDdmM1JQbWdiT0E0YnM0VXNxR0VvOHFkSmFjeEtkODB0Yl8zSTU3b2xWaFR4d283TXViUGIzb0lzTGdqUlNxQmo3dTNFSFU5OWlNbGNRSG5kNHdEbjc5Z01oVDJn",
+          "title": "Manifestation du samedi 19 décembre à Paris : quel parcours ? - Sortir à Paris",
+          "description": "Manifestation du samedi 19 décembre à Paris : quel parcours ? Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVy1GeFllU0tULUkxblJRaWI2MFBtbzJRamt6N181OHBRSllrbVdGN0hDSU8wLXJyaUI5eGpkdklWUWJTa1kzQXlaWGNva1QyTmdENWpYcFNTSUs5SFczTVV5dDdmM1JQbWdiT0E0YnM0VXNxR0VvOHFkSmFjeEtkODB0Yl8zSTU3b2xWaFR4d283TXViUGIzb0lzTGdqUlNxQmo3dTNFSFU5OWlNbGNRSG5kNHdEbjc5Z01oVDJn?oc=5",
+          "source": "Sortir à Paris",
+          "sourceHost": "www.sortiraparis.com",
+          "publisherUrl": "https://www.sortiraparis.com",
+          "publishedAt": "2026-12-17T18:17:50Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -1204,21 +1215,10 @@
           "publisherUrl": "https://www.sortiraparis.com",
           "publishedAt": "2026-12-17T08:00:00Z",
           "publisherDomainMatchesOfficial": false
-        },
-        {
-          "id": "CBMixAFBVV95cUxONWptN1AwbHlZU0Ytb2laTHNmVmpLYW8xeUtBRUxPZzAwOTQyc3dHcHloT3hLbFJSSzZIWDNKa0RCemEzU0RHSG90bHQzcTNHR20wQjl2NDZNOWpJLWlyWEtyU3FxUGdmVW5GMkJkQ1JnTUhTQUctTnU1Q25nZk5hNHN3WTJuMW5QRGxKMHBtUC1KUzVmSF90MG1UMGdUSGFVSTFGYktleElrX1EycGpwWHp6cmUxUWNET01YY2cyMmlHNDBF",
-          "title": "Manifestation du 18 décembre à Paris, la marche des solidarités - Sortir à Paris",
-          "description": "Manifestation du 18 décembre à Paris, la marche des solidarités Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONWptN1AwbHlZU0Ytb2laTHNmVmpLYW8xeUtBRUxPZzAwOTQyc3dHcHloT3hLbFJSSzZIWDNKa0RCemEzU0RHSG90bHQzcTNHR20wQjl2NDZNOWpJLWlyWEtyU3FxUGdmVW5GMkJkQ1JnTUhTQUctTnU1Q25nZk5hNHN3WTJuMW5QRGxKMHBtUC1KUzVmSF90MG1UMGdUSGFVSTFGYktleElrX1EycGpwWHp6cmUxUWNET01YY2cyMmlHNDBF?oc=5",
-          "source": "Sortir à Paris",
-          "sourceHost": "www.sortiraparis.com",
-          "publisherUrl": "https://www.sortiraparis.com",
-          "publishedAt": "2026-12-17T10:00:44Z",
-          "publisherDomainMatchesOfficial": false
         }
       ],
       "ok": true,
-      "checkedAt": "2026-12-18T17:48:59Z",
+      "checkedAt": "2026-12-18T21:44:09Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
@@ -1250,7 +1250,7 @@
         }
       ],
       "ok": true,
-      "checkedAt": "2026-12-18T17:48:59Z",
+      "checkedAt": "2026-12-18T21:44:09Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
@@ -1267,6 +1267,28 @@
           "sourceHost": "www.ratp.fr",
           "publisherUrl": "https://www.ratp.fr",
           "publishedAt": "2017-06-12T08:51:42Z",
+          "publisherDomainMatchesOfficial": true
+        },
+        {
+          "id": "CBMiN0FVX3lxTE1ZS1hqYVlVdWxTSmxaUi1MZFBKcjlRX2FfRlNsSXhRVmRvOVF3Q1FFaW9pUXZKdkk",
+          "title": "RATP : transports à Paris et en Ile-de-France : bus, métro, tramway, RER | RATP - RATP",
+          "description": "RATP : transports à Paris et en Ile-de-France : bus, métro, tramway, RER | RATP RATP",
+          "link": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE1ZS1hqYVlVdWxTSmxaUi1MZFBKcjlRX2FfRlNsSXhRVmRvOVF3Q1FFaW9pUXZKdkk?oc=5",
+          "source": "RATP",
+          "sourceHost": "www.ratp.fr",
+          "publisherUrl": "https://www.ratp.fr",
+          "publishedAt": "2017-06-12T08:24:01Z",
+          "publisherDomainMatchesOfficial": true
+        },
+        {
+          "id": "CBMiS0FVX3lxTE1VcTNjWWdsMXA3Rkpuc2ExVEl2b2NDRngxVjk0RXNsbVFaVl9qajdkTFlXbTlJbVVCSncwNk1wdHBZRzZvSnNSNXNlUQ",
+          "title": "Traffic information general bulletin - RATP",
+          "description": "Traffic information general bulletin RATP",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VcTNjWWdsMXA3Rkpuc2ExVEl2b2NDRngxVjk0RXNsbVFaVl9qajdkTFlXbTlJbVVCSncwNk1wdHBZRzZvSnNSNXNlUQ?oc=5",
+          "source": "RATP",
+          "sourceHost": "www.ratp.fr",
+          "publisherUrl": "https://www.ratp.fr",
+          "publishedAt": "2017-06-12T08:58:49Z",
           "publisherDomainMatchesOfficial": true
         },
         {
@@ -1300,17 +1322,6 @@
           "sourceHost": "www.bonjour-ratp.fr",
           "publisherUrl": "https://www.bonjour-ratp.fr",
           "publishedAt": "2026-10-22T07:00:00Z",
-          "publisherDomainMatchesOfficial": true
-        },
-        {
-          "id": "CBMiUkFVX3lxTE5QaW9Ta0o5R1FfYV9JaWVRYURrcE52ZllpZkxEQWtCMnBXbkRTQTNNQXktaGNoczhDUm05Mlo3WjRxRXZYTUk1eThQN3JYTWJvbUE",
-          "title": "Information Trafic : Métro, RER, Tramway, Transilien - Bonjour RATP",
-          "description": "Information Trafic : Métro, RER, Tramway, Transilien Bonjour RATP",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QaW9Ta0o5R1FfYV9JaWVRYURrcE52ZllpZkxEQWtCMnBXbkRTQTNNQXktaGNoczhDUm05Mlo3WjRxRXZYTUk1eThQN3JYTWJvbUE?oc=5",
-          "source": "Bonjour RATP",
-          "sourceHost": "www.bonjour-ratp.fr",
-          "publisherUrl": "https://www.bonjour-ratp.fr",
-          "publishedAt": "2022-12-09T00:15:51Z",
           "publisherDomainMatchesOfficial": true
         },
         {
@@ -1378,21 +1389,10 @@
           "publisherUrl": "https://www.bonjour-ratp.fr",
           "publishedAt": "2026-11-05T08:00:00Z",
           "publisherDomainMatchesOfficial": true
-        },
-        {
-          "id": "CBMiggFBVV95cUxPNG4yRERxQmtEYmN2RU1abWdGWGh6ZE5URkpVMEtJdXJHWFYyc2h5SzJZZE9PdHJhM3A4djBjUHhvRU9JaFEzMjRlWFM1UzBfUVlzV2E4amtjR21yZFE3bXcwVlRJTXR3YjVNdU1wVDhqTzFONVZSbmhOMjYwRFhFZ1JR",
-          "title": "Le Récap du WE : travaux et perturbations des 7 prochains jours (10 octobre au 16 octobre) - Bonjour RATP",
-          "description": "Le Récap du WE : travaux et perturbations des 7 prochains jours (10 octobre au 16 octobre) Bonjour RATP",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNG4yRERxQmtEYmN2RU1abWdGWGh6ZE5URkpVMEtJdXJHWFYyc2h5SzJZZE9PdHJhM3A4djBjUHhvRU9JaFEzMjRlWFM1UzBfUVlzV2E4amtjR21yZFE3bXcwVlRJTXR3YjVNdU1wVDhqTzFONVZSbmhOMjYwRFhFZ1JR?oc=5",
-          "source": "Bonjour RATP",
-          "sourceHost": "www.bonjour-ratp.fr",
-          "publisherUrl": "https://www.bonjour-ratp.fr",
-          "publishedAt": "2026-10-11T07:00:00Z",
-          "publisherDomainMatchesOfficial": true
         }
       ],
       "ok": true,
-      "checkedAt": "2026-12-18T17:48:59Z",
+      "checkedAt": "2026-12-18T21:44:10Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
@@ -1419,7 +1419,7 @@
           "source": "Le Louvre",
           "sourceHost": "www.louvre.fr",
           "publisherUrl": "https://www.louvre.fr",
-          "publishedAt": "1970-01-01T00:00:00Z",
+          "publishedAt": "2026-12-16T17:08:48Z",
           "publisherDomainMatchesOfficial": true
         },
         {
@@ -1431,6 +1431,17 @@
           "sourceHost": "www.musee-orsay.fr",
           "publisherUrl": "https://www.musee-orsay.fr",
           "publishedAt": "2026-12-05T08:00:00Z",
+          "publisherDomainMatchesOfficial": true
+        },
+        {
+          "id": "CBMijwFBVV95cUxQS0tXMUM4U3I4NjZmNVRVQ3ZtdXpOVUt0LXkyMHVOcnpvLUlEVjM2UDRZUXI3UVF2TW95ZHdFVW1Ldk9DbV9MRHl5b1pUcmxOdEw0MkYzYUxDZ2hDdzJMbGxaSWxaS0p4cm40MW5CZU1CcHF1RXktX1dGbldLSGo1VkgtRmIwd0l5Rm14dTBwQQ",
+          "title": "Vacances à Orsay 2026 - Musée d'Orsay",
+          "description": "Vacances à Orsay 2026 Musée d'Orsay",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS0tXMUM4U3I4NjZmNVRVQ3ZtdXpOVUt0LXkyMHVOcnpvLUlEVjM2UDRZUXI3UVF2TW95ZHdFVW1Ldk9DbV9MRHl5b1pUcmxOdEw0MkYzYUxDZ2hDdzJMbGxaSWxaS0p4cm40MW5CZU1CcHF1RXktX1dGbldLSGo1VkgtRmIwd0l5Rm14dTBwQQ?oc=5",
+          "source": "Musée d'Orsay",
+          "sourceHost": "www.musee-orsay.fr",
+          "publisherUrl": "https://www.musee-orsay.fr",
+          "publishedAt": "2026-03-26T16:48:23Z",
           "publisherDomainMatchesOfficial": true
         },
         {
@@ -1520,75 +1531,15 @@
           "publisherUrl": "https://www.centrepompidou.fr",
           "publishedAt": "2025-10-30T14:42:36Z",
           "publisherDomainMatchesOfficial": true
-        },
-        {
-          "id": "CBMipwFBVV95cUxNZ0gxTUxDR25CeGZ1SElRS1psbVhndzduOW4yX1FxQXJaWFlGZXRESjlPLTA0cUpDOEh0c2t5N2RVS0wyTlNpSmhrOWZnRFdLeEgzRnJrdzVFQUZvVVJaRGFGQUFYVnZBZlZvdThnczVVQTB4ak5Ia3M4OUVFVGVmWElzRHd4RXptc3pBUE9RMlg4YTF0QVZwSHlnN2JtUXBNMXM0TXFadw",
-          "title": "BILLETS D'ENTREE ET AUDIOGUIDES : Billet, place, pass & programmation | Expo - Musée d'Orsay",
-          "description": "BILLETS D'ENTREE ET AUDIOGUIDES : Billet, place, pass & programmation | Expo Musée d'Orsay",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0gxTUxDR25CeGZ1SElRS1psbVhndzduOW4yX1FxQXJaWFlGZXRESjlPLTA0cUpDOEh0c2t5N2RVS0wyTlNpSmhrOWZnRFdLeEgzRnJrdzVFQUZvVVJaRGFGQUFYVnZBZlZvdThnczVVQTB4ak5Ia3M4OUVFVGVmWElzRHd4RXptc3pBUE9RMlg4YTF0QVZwSHlnN2JtUXBNMXM0TXFadw?oc=5",
-          "source": "Musée d'Orsay",
-          "sourceHost": "billetterie.musee-orsay.fr",
-          "publisherUrl": "https://billetterie.musee-orsay.fr",
-          "publishedAt": "2026-11-16T16:37:47Z",
-          "publisherDomainMatchesOfficial": true
         }
       ],
       "ok": true,
-      "checkedAt": "2026-12-18T17:49:00Z",
+      "checkedAt": "2026-12-18T21:44:10Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     }
   ],
   "events": [
-    {
-      "id": "2026-12-18-demonstration",
-      "date": "2026-12-18",
-      "category": "demonstration",
-      "label": "游行/集会行动",
-      "status": "媒体/新闻标题线索；待官方核实",
-      "route": {
-        "status": "待核实",
-        "value": "标题/摘要中没有匹配到相关细节；请打开原文及当天官方公告核对。",
-        "evidence": []
-      },
-      "meetingTime": {
-        "status": "待核实",
-        "value": "标题/摘要中没有匹配到相关细节；请打开原文及当天官方公告核对。",
-        "evidence": []
-      },
-      "districts": {
-        "status": "待核实",
-        "value": "标题/摘要中没有匹配到相关细节；请打开原文及当天官方公告核对。",
-        "evidence": []
-      },
-      "transport": {
-        "status": "待核实",
-        "value": "标题/摘要中没有匹配到相关细节；请打开原文及当天官方公告核对。",
-        "evidence": []
-      },
-      "venues": {
-        "status": "待核实",
-        "value": "标题/摘要中没有匹配到相关细节；请打开原文及当天官方公告核对。",
-        "evidence": []
-      },
-      "venueOfficial": {
-        "status": "待核实",
-        "value": "标题/摘要中没有匹配到相关细节；请打开原文及当天官方公告核对。",
-        "evidence": []
-      },
-      "venueWatchList": "卢浮宫、奥赛博物馆、橘园美术馆、蓬皮杜中心、埃菲尔铁塔、圣礼拜堂、凡尔赛宫、凯旋门、荣军院、蒙马特",
-      "sources": [
-        {
-          "title": "Manifestation du 18 décembre à Paris, la marche des solidarités - Sortir à Paris",
-          "source": "Sortir à Paris",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONWptN1AwbHlZU0Ytb2laTHNmVmpLYW8xeUtBRUxPZzAwOTQyc3dHcHloT3hLbFJSSzZIWDNKa0RCemEzU0RHSG90bHQzcTNHR20wQjl2NDZNOWpJLWlyWEtyU3FxUGdmVW5GMkJkQ1JnTUhTQUctTnU1Q25nZk5hNHN3WTJuMW5QRGxKMHBtUC1KUzVmSF90MG1UMGdUSGFVSTFGYktleElrX1EycGpwWHp6cmUxUWNET01YY2cyMmlHNDBF?oc=5",
-          "publishedAt": "2026-12-17T10:00:44Z",
-          "officialDomainMatch": false,
-          "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:59Z"
-        }
-      ]
-    },
     {
       "id": "2026-12-19-demonstration",
       "date": "2026-12-19",
@@ -1611,14 +1562,34 @@
         "evidence": []
       },
       "transport": {
-        "status": "待核实",
-        "value": "标题/摘要中没有匹配到相关细节；请打开原文及当天官方公告核对。",
-        "evidence": []
+        "status": "新闻索引标题/摘要线索，尚未核验原文",
+        "value": "检索标题/摘要关键词线索；本站未打开或核验原文正文，不代表路线、交通或场馆影响已经确认。",
+        "evidence": [
+          {
+            "title": "Manifestation du 19 décembre à Paris : 21 stations de métro et RER fermées - Sortir à Paris",
+            "description": "Manifestation du 19 décembre à Paris : 21 stations de métro et RER fermées Sortir à Paris",
+            "source": "Sortir à Paris",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1h5ODFlQTZLZVF3MTJaZXljZVF3Y3J3UHdZN3ZRZ3RZOHFva21xZGVyNWQ4eEQxMTE3SERLZnF1UzNxa0IzRlhsSC1mZEhiNnNnT24xTFd5UGkyUlNiN1NWUUJ3U2xncHBjT0FLNUVHT3gtTlVRZmpkVURqSkNwR1FoNkNLWndOTmxhVGFQWVk1WjVZeVJLMW1TcTVLLUxZcERlMDlscVhodkxYMTVHbnlEQnV4VFdFTk5nZVBucmxOQlh3dHVGU3JkQjBfSy1DQVE?oc=5",
+            "officialDomainMatch": false,
+            "currentFeedSuccess": true,
+            "lastSuccessAt": "2026-12-18T21:44:08Z"
+          }
+        ]
       },
       "venues": {
-        "status": "待核实",
-        "value": "标题/摘要中没有匹配到相关细节；请打开原文及当天官方公告核对。",
-        "evidence": []
+        "status": "新闻索引标题/摘要线索，尚未核验原文",
+        "value": "检索标题/摘要关键词线索；本站未打开或核验原文正文，不代表路线、交通或场馆影响已经确认。",
+        "evidence": [
+          {
+            "title": "Manifestation du 19 décembre à Paris : 21 stations de métro et RER fermées - Sortir à Paris",
+            "description": "Manifestation du 19 décembre à Paris : 21 stations de métro et RER fermées Sortir à Paris",
+            "source": "Sortir à Paris",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1h5ODFlQTZLZVF3MTJaZXljZVF3Y3J3UHdZN3ZRZ3RZOHFva21xZGVyNWQ4eEQxMTE3SERLZnF1UzNxa0IzRlhsSC1mZEhiNnNnT24xTFd5UGkyUlNiN1NWUUJ3U2xncHBjT0FLNUVHT3gtTlVRZmpkVURqSkNwR1FoNkNLWndOTmxhVGFQWVk1WjVZeVJLMW1TcTVLLUxZcERlMDlscVhodkxYMTVHbnlEQnV4VFdFTk5nZVBucmxOQlh3dHVGU3JkQjBfSy1DQVE?oc=5",
+            "officialDomainMatch": false,
+            "currentFeedSuccess": true,
+            "lastSuccessAt": "2026-12-18T21:44:08Z"
+          }
+        ]
       },
       "venueOfficial": {
         "status": "待核实",
@@ -1628,22 +1599,40 @@
       "venueWatchList": "卢浮宫、奥赛博物馆、橘园美术馆、蓬皮杜中心、埃菲尔铁塔、圣礼拜堂、凡尔赛宫、凯旋门、荣军院、蒙马特",
       "sources": [
         {
+          "title": "Manifestation du 19 décembre à Paris : 21 stations de métro et RER fermées - Sortir à Paris",
+          "source": "Sortir à Paris",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1h5ODFlQTZLZVF3MTJaZXljZVF3Y3J3UHdZN3ZRZ3RZOHFva21xZGVyNWQ4eEQxMTE3SERLZnF1UzNxa0IzRlhsSC1mZEhiNnNnT24xTFd5UGkyUlNiN1NWUUJ3U2xncHBjT0FLNUVHT3gtTlVRZmpkVURqSkNwR1FoNkNLWndOTmxhVGFQWVk1WjVZeVJLMW1TcTVLLUxZcERlMDlscVhodkxYMTVHbnlEQnV4VFdFTk5nZVBucmxOQlh3dHVGU3JkQjBfSy1DQVE?oc=5",
+          "publishedAt": "2026-12-18T20:55:31Z",
+          "officialDomainMatch": false,
+          "currentFeedSuccess": true,
+          "lastSuccessAt": "2026-12-18T21:44:08Z"
+        },
+        {
+          "title": "Manifestation du samedi 19 décembre à Paris : quel parcours validé ? - Sortir à Paris",
+          "source": "Sortir à Paris",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkNTdTNwT3QxaEtDZXVRaXBhNWsxYW41WkRqdEtYd1hFQV81clZHeFI5Wnp2dHFwM2pyU3VwbnExZU1sekU4OHhwN3E4WHJtUElEQW40RHFnME5qSE5ucVJqRHNfSHdQclJXbFJzTXJ6ejlHWVNEUDVWUE81TGQ3WnMyQWhjeENIMmh5cUtKZFNwYms1R0VKX2RraHNpZVpjLUtrdkcxenhRWURwazBzcWFPZVhMemlKTFM2RXdrckdNYXRmbHZB?oc=5",
+          "publishedAt": "2026-12-18T20:42:46Z",
+          "officialDomainMatch": false,
+          "currentFeedSuccess": true,
+          "lastSuccessAt": "2026-12-18T21:44:08Z"
+        },
+        {
           "title": "Manifestation du 19 décembre à Paris : à quoi s’attendre ce samedi ? - Sortir à Paris",
           "source": "Sortir à Paris",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNajl3TE1ud0o5SGI1a0dENko3bmVUaDNXRUhyOTl0TGtNRlpGbFdDa3MyQTBqa1RweFhJYnViZXlHUmFOZkFaNGcxREV6Vkd6QVJZM184cXNwNUJMdGF4V2p1OHEzbkFJeFh6VkdTQXJRLXN3MlkwZmVwSjJ5ZFBXQ0I5LUxlSVFSWE56R0RoaVM4RlVETF90X2xxUHNYWmExQ3d5UlFvSXBlTFVvR3hPTEZlLTlQaHYyckQ5aHE4ZEhiaGwwblpN?oc=5",
-          "publishedAt": "2026-12-18T16:44:51Z",
+          "publishedAt": "2026-12-18T19:57:22Z",
           "officialDomainMatch": false,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:58Z"
+          "lastSuccessAt": "2026-12-18T21:44:08Z"
         },
         {
           "title": "Manifestations et blocages du samedi 19 décembre 2026 : la carte, dépôts de carburant, péages, villes et horaires - Les Voitures",
           "source": "Les Voitures",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMdHVNbXE1bFdYcWliNWJkSE0yR0RKYmJNRXQ1cDVWZmNvT1JLUlpDUVp5U2xIV3hiWlpHRjN1cXRScEdjMzZrV3dlVzFjX0ZUZnJNMjYtN0NRaVZK?oc=5",
-          "publishedAt": "2026-12-18T15:21:58Z",
+          "publishedAt": "2026-12-18T18:27:05Z",
           "officialDomainMatch": false,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:58Z"
+          "lastSuccessAt": "2026-12-18T21:44:08Z"
         },
         {
           "title": "Manifestation du samedi 19 décembre à Paris : quel parcours ? - Sortir à Paris",
@@ -1652,7 +1641,7 @@
           "publishedAt": "2026-12-17T18:17:50Z",
           "officialDomainMatch": false,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:58Z"
+          "lastSuccessAt": "2026-12-18T21:44:08Z"
         },
         {
           "title": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays - Le Monde.fr",
@@ -1661,25 +1650,7 @@
           "publishedAt": "2026-12-17T12:49:00Z",
           "officialDomainMatch": false,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:59Z"
-        },
-        {
-          "title": "Manifestation du 19 décembre à Paris : un parcours de République à Nation déposé par les Gilets jaunes et les organisations étudiantes - Le Parisien",
-          "source": "Le Parisien",
-          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZ0NwNFpvNDRCRURBV0ZfQTdQV3l3bEhva0lPS2t2TlJwcUt0WW42aXNIOExkVHRHYmVROTY4Z2xXbDkwZnV3RG5udlpEZmZUMHF3TmtqVE5GNkNCRi02RWhBQU9YZ0RBQnIxV25xODNSOERWRHVRNktWa0lzcUhrSFUzak55cHExWFRtU3NuTUtZZmJvLURWOTVxQ2xnREgxdmhWcXFwaXVqS0JzZmU2SFZBUkRXOHd6NkZQeUUteEJHVFlLRlNBRmhGU2wxMnd0NlZxajN1WnUza2tyMnFFRjZTYzREaG8tQ1JXVGNmdHRCcld0WVpfNkxsRmhOOFFoYWplVkRfRVBkMEdSckVuSjljWXltd093RzVRVTdFaVVPTmUyQTVGNDNtUUl5Nm9ueHpV?oc=5",
-          "publishedAt": "2026-12-16T09:57:13Z",
-          "officialDomainMatch": false,
-          "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:59Z"
-        },
-        {
-          "title": "Manifestation du 19 décembre à Paris : où et à quoi s'attendre ce samedi ? - Sortir à Paris",
-          "source": "Sortir à Paris",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeS1PdEJOWS1pUk5mX1hpSllEeVN3Wjc1S3VSNGlPeU5yVXd5QzRWWXFLSTdXY0l5MF9TR3NlcHZDT0dHOUNMaFQ4YnFZUUFzbFoxSlpHZFQxYmY0RWlhTHIyS1N3a1VrSjM2MmNXOE44NmNSYUNzRkJRWXZ1czZhVkFqV1NvR29fbURSUjJoemlsNWN0NkJkUmRxclBCdHRqTnl3WGdxbEh0ekd3bEJyZVBFeVlBelotSnkySUlmNDBraGNQSEg5SGJwVTZhcHM?oc=5",
-          "publishedAt": "2026-12-16T08:00:00Z",
-          "officialDomainMatch": false,
-          "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:59Z"
+          "lastSuccessAt": "2026-12-18T21:44:09Z"
         }
       ]
     },
@@ -1715,7 +1686,7 @@
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUV3R3RlY1B3TXJXbWt1cC01TGVjZTRHc3pORnNkODVycXEtZmltd25RTDExdk9sNE9WVC1uNnZib0drZGg5eV9pdzI5b1Bub1NFQVdCSDA2aHIyREVpa3ZtR1BuYkhJdjhqSFdNQzlzaWxSY25pdXNCWFJCOWduWmZ3Yw?oc=5",
             "officialDomainMatch": true,
             "currentFeedSuccess": true,
-            "lastSuccessAt": "2026-12-18T17:48:59Z"
+            "lastSuccessAt": "2026-12-18T21:44:10Z"
           }
         ]
       },
@@ -1730,7 +1701,7 @@
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUV3R3RlY1B3TXJXbWt1cC01TGVjZTRHc3pORnNkODVycXEtZmltd25RTDExdk9sNE9WVC1uNnZib0drZGg5eV9pdzI5b1Bub1NFQVdCSDA2aHIyREVpa3ZtR1BuYkhJdjhqSFdNQzlzaWxSY25pdXNCWFJCOWduWmZ3Yw?oc=5",
             "officialDomainMatch": true,
             "currentFeedSuccess": true,
-            "lastSuccessAt": "2026-12-18T17:48:59Z"
+            "lastSuccessAt": "2026-12-18T21:44:10Z"
           }
         ]
       },
@@ -1748,16 +1719,16 @@
           "publishedAt": "2026-12-01T08:00:00Z",
           "officialDomainMatch": true,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:59Z"
+          "lastSuccessAt": "2026-12-18T21:44:10Z"
         },
         {
           "title": "Manifestations et blocages du samedi 19 décembre 2026 : la carte, dépôts de carburant, péages, villes et horaires - Les Voitures",
           "source": "Les Voitures",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMdHVNbXE1bFdYcWliNWJkSE0yR0RKYmJNRXQ1cDVWZmNvT1JLUlpDUVp5U2xIV3hiWlpHRjN1cXRScEdjMzZrV3dlVzFjX0ZUZnJNMjYtN0NRaVZK?oc=5",
-          "publishedAt": "2026-12-18T15:21:58Z",
+          "publishedAt": "2026-12-18T18:27:05Z",
           "officialDomainMatch": false,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:58Z"
+          "lastSuccessAt": "2026-12-18T21:44:08Z"
         }
       ]
     },
@@ -1783,24 +1754,24 @@
         "evidence": []
       },
       "transport": {
-        "status": "待核实",
-        "value": "标题/摘要中没有匹配到相关细节；请打开原文及当天官方公告核对。",
-        "evidence": []
-      },
-      "venues": {
         "status": "新闻索引标题/摘要线索，尚未核验原文",
         "value": "检索标题/摘要关键词线索；本站未打开或核验原文正文，不代表路线、交通或场馆影响已经确认。",
         "evidence": [
           {
-            "title": "Grève du 1er décembre 2026 : cantine, garderie ou crèche fermée, faut-il payer et comment se faire rembourser - Reda KOHEN",
-            "description": "Grève du 1er décembre 2026 : cantine, garderie ou crèche fermée, faut-il payer et comment se faire rembourser Reda KOHEN",
-            "source": "Reda KOHEN",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0VhZVhBX1FCVTJxVnBzSm9RNUJ2R3ZhUDlMcEtMYnFYaEg4NUpKbWpNYXlwTk1tV2tSWXlzWW1NajdGOUNmRUtqRklpNTFZWnNlTXRpZlVUaEo3amFvcUNHMUZIdURXa21WN28wOWFaQmNJU2ZXS3JwcWxFMHJvZURZUF9ZYVVxQWgzSFNqWDE3dEJoUmRYRTNjd2V4ZUE2Y1huUDhLRGpnY1E?oc=5",
+            "title": "Grève ADP du 17 au 20 décembre levée : vols, RER, plan B - Pixidia",
+            "description": "Grève ADP du 17 au 20 décembre levée : vols, RER, plan B Pixidia",
+            "source": "Pixidia",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81OGUxLXFxWDhVUTZ3ZHZXUTBzbnNrQ2VGUE9Qai05WHBIdXRILVBGbmdtcDU5NUNrM0FfWHdkTHlLdnRYaUtlckkxdnR5ZzJ0bjhCQ0w2M0ZiOS1LRFpxOWI3cFYxaUhVeU8wUE9EYw?oc=5",
             "officialDomainMatch": false,
             "currentFeedSuccess": true,
-            "lastSuccessAt": "2026-12-18T17:48:58Z"
+            "lastSuccessAt": "2026-12-18T21:44:09Z"
           }
         ]
+      },
+      "venues": {
+        "status": "待核实",
+        "value": "标题/摘要中没有匹配到相关细节；请打开原文及当天官方公告核对。",
+        "evidence": []
       },
       "venueOfficial": {
         "status": "待核实",
@@ -1810,22 +1781,22 @@
       "venueWatchList": "卢浮宫、奥赛博物馆、橘园美术馆、蓬皮杜中心、埃菲尔铁塔、圣礼拜堂、凡尔赛宫、凯旋门、荣军院、蒙马特",
       "sources": [
         {
+          "title": "Grève ADP du 17 au 20 décembre levée : vols, RER, plan B - Pixidia",
+          "source": "Pixidia",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81OGUxLXFxWDhVUTZ3ZHZXUTBzbnNrQ2VGUE9Qai05WHBIdXRILVBGbmdtcDU5NUNrM0FfWHdkTHlLdnRYaUtlckkxdnR5ZzJ0bjhCQ0w2M0ZiOS1LRFpxOWI3cFYxaUhVeU8wUE9EYw?oc=5",
+          "publishedAt": "2026-12-18T17:20:54Z",
+          "officialDomainMatch": false,
+          "currentFeedSuccess": true,
+          "lastSuccessAt": "2026-12-18T21:44:09Z"
+        },
+        {
           "title": "Grève Air France décembre 2026 : préavis levés, vos droits - Pixidia",
           "source": "Pixidia",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fbWRSd3JvZzdVcG1kWUJ5ejhuTC1OWmdZbmRYUEs2ZHpnSmkwaU04dC1FQWJwT0pwSzVKczV3SmNoclppWUhjOGh5ZTd4aVBPWXhreXN2OVJDSHM?oc=5",
-          "publishedAt": "2026-12-18T03:53:47Z",
+          "publishedAt": "2026-12-17T08:00:00Z",
           "officialDomainMatch": false,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:59Z"
-        },
-        {
-          "title": "Grève à Roissy et Orly du 17 au 20 décembre 2026 : les infos - Sortir à Paris",
-          "source": "Sortir à Paris",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRkl6ZVFrclBsZUlrVmtKYzE5SktxUDVYQjZKVzJPZ25xRDNOZlJqMjJ4TlEyUmtyTmlnMDRHcGFtWFh2NXRzc05ReVdweElIekdBeTY1Y0ZuVkdjR2liQVNQdlJVWHZjVGhoaVR5NWk5aFZFOWEydDlRRS01WXNkQWtId3ZOODJEWG40NzFPNkNXTDZuOGlaRU5CaGJnZTJqR1NsRWNnT0psbzlmLVVCbjI1N094bTZjMnZhVktIYw?oc=5",
-          "publishedAt": "2026-12-14T08:00:00Z",
-          "officialDomainMatch": false,
-          "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:58Z"
+          "lastSuccessAt": "2026-12-18T21:44:09Z"
         },
         {
           "title": "Travail social : Envoludia en grève le 16 décembre 2026 - https://solidaires93.org/",
@@ -1834,25 +1805,7 @@
           "publishedAt": "2026-12-09T08:00:00Z",
           "officialDomainMatch": false,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:58Z"
-        },
-        {
-          "title": "Grève décembre 2026 : Roissy et Orly concernés avant Noël - infostourisme.com",
-          "source": "infostourisme.com",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZF9aaTFDdkhQYkUxaFBMWkxRTWx0aUx1M09JNkl2UGVCYXJsbHQ0ZGl3VERyWjlhX2x5RWlwU0tTTW96RTNCVzNaVmhaSTNwdVR3WS1oTGFZeXB6T1h6NGZUU09KRWktZVU0dkV4enR6Qkc4WVl1Y20xYl9IeEJWLS1pLVFCWEFfUWYxNlhmMnFGVm5MZndJb0Fn?oc=5",
-          "publishedAt": "2026-12-03T08:00:00Z",
-          "officialDomainMatch": false,
-          "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:58Z"
-        },
-        {
-          "title": "Grève du 1er décembre 2026 : cantine, garderie ou crèche fermée, faut-il payer et comment se faire rembourser - Reda KOHEN",
-          "source": "Reda KOHEN",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0VhZVhBX1FCVTJxVnBzSm9RNUJ2R3ZhUDlMcEtMYnFYaEg4NUpKbWpNYXlwTk1tV2tSWXlzWW1NajdGOUNmRUtqRklpNTFZWnNlTXRpZlVUaEo3amFvcUNHMUZIdURXa21WN28wOWFaQmNJU2ZXS3JwcWxFMHJvZURZUF9ZYVVxQWgzSFNqWDE3dEJoUmRYRTNjd2V4ZUE2Y1huUDhLRGpnY1E?oc=5",
-          "publishedAt": "2026-12-01T08:00:00Z",
-          "officialDomainMatch": false,
-          "currentFeedSuccess": true,
-          "lastSuccessAt": "2026-12-18T17:48:58Z"
+          "lastSuccessAt": "2026-12-18T21:44:08Z"
         }
       ]
     }
