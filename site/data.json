@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:28:34Z",
+  "generatedAt": "2027-01-02T03:39:14Z",
   "trip": {
     "startDate": "2026-11-03",
     "endDate": "2026-11-09",
@@ -9,25 +9,25 @@
     "startDate": "2026-11-03",
     "endDate": "2026-11-09",
     "focusDate": "2026-11-05",
-    "updatedAt": "2027-01-01T23:28:34Z",
+    "updatedAt": "2027-01-02T03:39:14Z",
     "priority": "集体游行/罢工优先；每天同时检查交通和景点/场馆影响",
     "days": [
       {
         "date": "2026-11-03",
         "focus": false,
         "collective": {
-          "status": "暂未检索到集体行动日期线索",
-          "value": "暂未检索到当天集体游行、罢工或集会的日期线索；不等于当天没有活动。",
+          "status": "来源刷新失败，无法判断",
+          "value": "行动源本轮有失败，请打开警方及媒体来源核对。",
           "events": []
         },
         "transport": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天交通关闭、改道或运力变化线索；不等于线路一定正常。",
+          "status": "来源刷新失败，无法判断",
+          "value": "交通信息源本轮刷新失败，无法判断当天线路状态；请打开对应官方公告核对。",
           "evidence": []
         },
         "venues": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天景点/场馆影响线索；不等于保证开放。",
+          "status": "来源刷新失败，无法判断",
+          "value": "景点/场馆相关信息源本轮刷新失败，无法判断当天影响；请打开对应官方公告核对。",
           "evidence": [],
           "watchList": "卢浮宫、奥赛博物馆、橘园美术馆、蓬皮杜中心、埃菲尔铁塔、圣礼拜堂、凡尔赛宫、凯旋门、荣军院、蒙马特"
         },
@@ -36,18 +36,18 @@
             {
               "id": "police",
               "label": "警方公告检索线索",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:34Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:34Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             },
             {
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -55,8 +55,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -64,8 +64,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 0,
               "error": ""
             }
@@ -75,19 +75,19 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:15Z",
+              "lastSuccessAt": "2027-01-02T03:39:15Z",
               "itemCount": 12,
               "error": ""
             },
             {
               "id": "action_impacts",
               "label": "交通运营影响信息",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:36Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             }
           ],
           "venues": [
@@ -95,8 +95,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:17Z",
+              "lastSuccessAt": "2027-01-02T03:39:17Z",
               "itemCount": 12,
               "error": ""
             }
@@ -107,18 +107,18 @@
         "date": "2026-11-04",
         "focus": false,
         "collective": {
-          "status": "暂未检索到集体行动日期线索",
-          "value": "暂未检索到当天集体游行、罢工或集会的日期线索；不等于当天没有活动。",
+          "status": "来源刷新失败，无法判断",
+          "value": "行动源本轮有失败，请打开警方及媒体来源核对。",
           "events": []
         },
         "transport": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天交通关闭、改道或运力变化线索；不等于线路一定正常。",
+          "status": "来源刷新失败，无法判断",
+          "value": "交通信息源本轮刷新失败，无法判断当天线路状态；请打开对应官方公告核对。",
           "evidence": []
         },
         "venues": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天景点/场馆影响线索；不等于保证开放。",
+          "status": "来源刷新失败，无法判断",
+          "value": "景点/场馆相关信息源本轮刷新失败，无法判断当天影响；请打开对应官方公告核对。",
           "evidence": [],
           "watchList": "卢浮宫、奥赛博物馆、橘园美术馆、蓬皮杜中心、埃菲尔铁塔、圣礼拜堂、凡尔赛宫、凯旋门、荣军院、蒙马特"
         },
@@ -127,18 +127,18 @@
             {
               "id": "police",
               "label": "警方公告检索线索",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:34Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:34Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             },
             {
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -146,8 +146,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -155,8 +155,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 0,
               "error": ""
             }
@@ -166,19 +166,19 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:15Z",
+              "lastSuccessAt": "2027-01-02T03:39:15Z",
               "itemCount": 12,
               "error": ""
             },
             {
               "id": "action_impacts",
               "label": "交通运营影响信息",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:36Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             }
           ],
           "venues": [
@@ -186,8 +186,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:17Z",
+              "lastSuccessAt": "2027-01-02T03:39:17Z",
               "itemCount": 12,
               "error": ""
             }
@@ -198,18 +198,18 @@
         "date": "2026-11-05",
         "focus": true,
         "collective": {
-          "status": "暂未检索到集体行动日期线索",
-          "value": "暂未检索到当天集体游行、罢工或集会的日期线索；不等于当天没有活动。",
+          "status": "来源刷新失败，无法判断",
+          "value": "行动源本轮有失败，请打开警方及媒体来源核对。",
           "events": []
         },
         "transport": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天交通关闭、改道或运力变化线索；不等于线路一定正常。",
+          "status": "来源刷新失败，无法判断",
+          "value": "交通信息源本轮刷新失败，无法判断当天线路状态；请打开对应官方公告核对。",
           "evidence": []
         },
         "venues": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天景点/场馆影响线索；不等于保证开放。",
+          "status": "来源刷新失败，无法判断",
+          "value": "景点/场馆相关信息源本轮刷新失败，无法判断当天影响；请打开对应官方公告核对。",
           "evidence": [],
           "watchList": "卢浮宫、奥赛博物馆、橘园美术馆、蓬皮杜中心、埃菲尔铁塔、圣礼拜堂、凡尔赛宫、凯旋门、荣军院、蒙马特"
         },
@@ -218,18 +218,18 @@
             {
               "id": "police",
               "label": "警方公告检索线索",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:34Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:34Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             },
             {
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -237,8 +237,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -246,8 +246,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 0,
               "error": ""
             }
@@ -257,19 +257,19 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:15Z",
+              "lastSuccessAt": "2027-01-02T03:39:15Z",
               "itemCount": 12,
               "error": ""
             },
             {
               "id": "action_impacts",
               "label": "交通运营影响信息",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:36Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             }
           ],
           "venues": [
@@ -277,8 +277,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:17Z",
+              "lastSuccessAt": "2027-01-02T03:39:17Z",
               "itemCount": 12,
               "error": ""
             }
@@ -289,18 +289,18 @@
         "date": "2026-11-06",
         "focus": false,
         "collective": {
-          "status": "暂未检索到集体行动日期线索",
-          "value": "暂未检索到当天集体游行、罢工或集会的日期线索；不等于当天没有活动。",
+          "status": "来源刷新失败，无法判断",
+          "value": "行动源本轮有失败，请打开警方及媒体来源核对。",
           "events": []
         },
         "transport": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天交通关闭、改道或运力变化线索；不等于线路一定正常。",
+          "status": "来源刷新失败，无法判断",
+          "value": "交通信息源本轮刷新失败，无法判断当天线路状态；请打开对应官方公告核对。",
           "evidence": []
         },
         "venues": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天景点/场馆影响线索；不等于保证开放。",
+          "status": "来源刷新失败，无法判断",
+          "value": "景点/场馆相关信息源本轮刷新失败，无法判断当天影响；请打开对应官方公告核对。",
           "evidence": [],
           "watchList": "卢浮宫、奥赛博物馆、橘园美术馆、蓬皮杜中心、埃菲尔铁塔、圣礼拜堂、凡尔赛宫、凯旋门、荣军院、蒙马特"
         },
@@ -309,18 +309,18 @@
             {
               "id": "police",
               "label": "警方公告检索线索",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:34Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:34Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             },
             {
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -328,8 +328,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -337,8 +337,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 0,
               "error": ""
             }
@@ -348,19 +348,19 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:15Z",
+              "lastSuccessAt": "2027-01-02T03:39:15Z",
               "itemCount": 12,
               "error": ""
             },
             {
               "id": "action_impacts",
               "label": "交通运营影响信息",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:36Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             }
           ],
           "venues": [
@@ -368,8 +368,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:17Z",
+              "lastSuccessAt": "2027-01-02T03:39:17Z",
               "itemCount": 12,
               "error": ""
             }
@@ -380,18 +380,18 @@
         "date": "2026-11-07",
         "focus": false,
         "collective": {
-          "status": "暂未检索到集体行动日期线索",
-          "value": "暂未检索到当天集体游行、罢工或集会的日期线索；不等于当天没有活动。",
+          "status": "来源刷新失败，无法判断",
+          "value": "行动源本轮有失败，请打开警方及媒体来源核对。",
           "events": []
         },
         "transport": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天交通关闭、改道或运力变化线索；不等于线路一定正常。",
+          "status": "来源刷新失败，无法判断",
+          "value": "交通信息源本轮刷新失败，无法判断当天线路状态；请打开对应官方公告核对。",
           "evidence": []
         },
         "venues": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天景点/场馆影响线索；不等于保证开放。",
+          "status": "来源刷新失败，无法判断",
+          "value": "景点/场馆相关信息源本轮刷新失败，无法判断当天影响；请打开对应官方公告核对。",
           "evidence": [],
           "watchList": "卢浮宫、奥赛博物馆、橘园美术馆、蓬皮杜中心、埃菲尔铁塔、圣礼拜堂、凡尔赛宫、凯旋门、荣军院、蒙马特"
         },
@@ -400,18 +400,18 @@
             {
               "id": "police",
               "label": "警方公告检索线索",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:34Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:34Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             },
             {
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -419,8 +419,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -428,8 +428,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 0,
               "error": ""
             }
@@ -439,19 +439,19 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:15Z",
+              "lastSuccessAt": "2027-01-02T03:39:15Z",
               "itemCount": 12,
               "error": ""
             },
             {
               "id": "action_impacts",
               "label": "交通运营影响信息",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:36Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             }
           ],
           "venues": [
@@ -459,8 +459,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:17Z",
+              "lastSuccessAt": "2027-01-02T03:39:17Z",
               "itemCount": 12,
               "error": ""
             }
@@ -471,18 +471,18 @@
         "date": "2026-11-08",
         "focus": false,
         "collective": {
-          "status": "暂未检索到集体行动日期线索",
-          "value": "暂未检索到当天集体游行、罢工或集会的日期线索；不等于当天没有活动。",
+          "status": "来源刷新失败，无法判断",
+          "value": "行动源本轮有失败，请打开警方及媒体来源核对。",
           "events": []
         },
         "transport": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天交通关闭、改道或运力变化线索；不等于线路一定正常。",
+          "status": "来源刷新失败，无法判断",
+          "value": "交通信息源本轮刷新失败，无法判断当天线路状态；请打开对应官方公告核对。",
           "evidence": []
         },
         "venues": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天景点/场馆影响线索；不等于保证开放。",
+          "status": "来源刷新失败，无法判断",
+          "value": "景点/场馆相关信息源本轮刷新失败，无法判断当天影响；请打开对应官方公告核对。",
           "evidence": [],
           "watchList": "卢浮宫、奥赛博物馆、橘园美术馆、蓬皮杜中心、埃菲尔铁塔、圣礼拜堂、凡尔赛宫、凯旋门、荣军院、蒙马特"
         },
@@ -491,18 +491,18 @@
             {
               "id": "police",
               "label": "警方公告检索线索",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:34Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:34Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             },
             {
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -510,8 +510,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -519,8 +519,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 0,
               "error": ""
             }
@@ -530,19 +530,19 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:15Z",
+              "lastSuccessAt": "2027-01-02T03:39:15Z",
               "itemCount": 12,
               "error": ""
             },
             {
               "id": "action_impacts",
               "label": "交通运营影响信息",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:36Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             }
           ],
           "venues": [
@@ -550,8 +550,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:17Z",
+              "lastSuccessAt": "2027-01-02T03:39:17Z",
               "itemCount": 12,
               "error": ""
             }
@@ -562,18 +562,18 @@
         "date": "2026-11-09",
         "focus": false,
         "collective": {
-          "status": "暂未检索到集体行动日期线索",
-          "value": "暂未检索到当天集体游行、罢工或集会的日期线索；不等于当天没有活动。",
+          "status": "来源刷新失败，无法判断",
+          "value": "行动源本轮有失败，请打开警方及媒体来源核对。",
           "events": []
         },
         "transport": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天交通关闭、改道或运力变化线索；不等于线路一定正常。",
+          "status": "来源刷新失败，无法判断",
+          "value": "交通信息源本轮刷新失败，无法判断当天线路状态；请打开对应官方公告核对。",
           "evidence": []
         },
         "venues": {
-          "status": "未检索到当天确认线索",
-          "value": "暂未检索到当天景点/场馆影响线索；不等于保证开放。",
+          "status": "来源刷新失败，无法判断",
+          "value": "景点/场馆相关信息源本轮刷新失败，无法判断当天影响；请打开对应官方公告核对。",
           "evidence": [],
           "watchList": "卢浮宫、奥赛博物馆、橘园美术馆、蓬皮杜中心、埃菲尔铁塔、圣礼拜堂、凡尔赛宫、凯旋门、荣军院、蒙马特"
         },
@@ -582,18 +582,18 @@
             {
               "id": "police",
               "label": "警方公告检索线索",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:34Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:34Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             },
             {
               "id": "news",
               "label": "媒体报道检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -601,8 +601,8 @@
               "id": "action_dates",
               "label": "巴黎未来行动日期检索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 12,
               "error": ""
             },
@@ -610,8 +610,8 @@
               "id": "action_routes",
               "label": "游行路线及集合信息",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:16Z",
+              "lastSuccessAt": "2027-01-02T03:39:16Z",
               "itemCount": 0,
               "error": ""
             }
@@ -621,19 +621,19 @@
               "id": "transport",
               "label": "交通运营商检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:35Z",
-              "lastSuccessAt": "2027-01-01T23:28:35Z",
+              "checkedAt": "2027-01-02T03:39:15Z",
+              "lastSuccessAt": "2027-01-02T03:39:15Z",
               "itemCount": 12,
               "error": ""
             },
             {
               "id": "action_impacts",
               "label": "交通运营影响信息",
-              "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
+              "ok": false,
+              "checkedAt": "2027-01-02T03:39:14Z",
               "lastSuccessAt": "2027-01-01T23:28:36Z",
               "itemCount": 12,
-              "error": ""
+              "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）"
             }
           ],
           "venues": [
@@ -641,8 +641,8 @@
               "id": "venue_impacts",
               "label": "景点/场馆官方公告检索线索",
               "ok": true,
-              "checkedAt": "2027-01-01T23:28:36Z",
-              "lastSuccessAt": "2027-01-01T23:28:36Z",
+              "checkedAt": "2027-01-02T03:39:17Z",
+              "lastSuccessAt": "2027-01-02T03:39:17Z",
               "itemCount": 12,
               "error": ""
             }
@@ -791,9 +791,10 @@
           "publisherDomainMatchesOfficial": true
         }
       ],
-      "ok": true,
-      "checkedAt": "2027-01-01T23:28:34Z",
-      "error": "",
+      "ok": false,
+      "checkedAt": "2027-01-02T03:39:14Z",
+      "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）",
+      "lastSuccessAt": "2027-01-01T23:28:34Z",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
     {
@@ -823,14 +824,14 @@
           "publisherDomainMatchesOfficial": true
         },
         {
-          "id": "CBMiN0FVX3lxTE1ZS1hqYVlVdWxTSmxaUi1MZFBKcjlRX2FfRlNsSXhRVmRvOVF3Q1FFaW9pUXZKdkk",
-          "title": "RATP : transports à Paris et en Ile-de-France : bus, métro, tramway, RER | RATP - RATP",
-          "description": "RATP : transports à Paris et en Ile-de-France : bus, métro, tramway, RER | RATP RATP",
-          "link": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE1ZS1hqYVlVdWxTSmxaUi1MZFBKcjlRX2FfRlNsSXhRVmRvOVF3Q1FFaW9pUXZKdkk?oc=5",
-          "source": "RATP",
-          "sourceHost": "www.ratp.fr",
-          "publisherUrl": "https://www.ratp.fr",
-          "publishedAt": "2017-06-12T08:24:01Z",
+          "id": "CBMiQEFVX3lxTE04eWktUVRObEE4V0hveUtReWhoWldPcjBDeWNFU1ZXVW1jSFRtb3FDemZvdGtNR3JoUkNZeW5IVE0",
+          "title": "Transilien : Transports SNCF à Paris et en Île-de-France - Transilien",
+          "description": "Transilien : Transports SNCF à Paris et en Île-de-France Transilien",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE04eWktUVRObEE4V0hveUtReWhoWldPcjBDeWNFU1ZXVW1jSFRtb3FDemZvdGtNR3JoUkNZeW5IVE0?oc=5",
+          "source": "Transilien",
+          "sourceHost": "www.transilien.com",
+          "publisherUrl": "https://www.transilien.com",
+          "publishedAt": "2006-12-12T02:29:25Z",
           "publisherDomainMatchesOfficial": true
         },
         {
@@ -845,14 +846,25 @@
           "publisherDomainMatchesOfficial": true
         },
         {
-          "id": "CBMiQEFVX3lxTE04eWktUVRObEE4V0hveUtReWhoWldPcjBDeWNFU1ZXVW1jSFRtb3FDemZvdGtNR3JoUkNZeW5IVE0",
-          "title": "Transilien : Transports SNCF à Paris et en Île-de-France - Transilien",
-          "description": "Transilien : Transports SNCF à Paris et en Île-de-France Transilien",
-          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE04eWktUVRObEE4V0hveUtReWhoWldPcjBDeWNFU1ZXVW1jSFRtb3FDemZvdGtNR3JoUkNZeW5IVE0?oc=5",
+          "id": "CBMiN0FVX3lxTE1ZS1hqYVlVdWxTSmxaUi1MZFBKcjlRX2FfRlNsSXhRVmRvOVF3Q1FFaW9pUXZKdkk",
+          "title": "RATP : transports à Paris et en Ile-de-France : bus, métro, tramway, RER | RATP - RATP",
+          "description": "RATP : transports à Paris et en Ile-de-France : bus, métro, tramway, RER | RATP RATP",
+          "link": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE1ZS1hqYVlVdWxTSmxaUi1MZFBKcjlRX2FfRlNsSXhRVmRvOVF3Q1FFaW9pUXZKdkk?oc=5",
+          "source": "RATP",
+          "sourceHost": "www.ratp.fr",
+          "publisherUrl": "https://www.ratp.fr",
+          "publishedAt": "2017-06-12T08:24:01Z",
+          "publisherDomainMatchesOfficial": true
+        },
+        {
+          "id": "CBMiXkFVX3lxTE1SN0EzVkU0a29sOUQ1UlZRclFCcUF3cm1rSmNXRm9kbFhlZU5yRXFHWHJfOTVOZTkzeVNQNUpaUTZwMU5EOFY4WklNVkxXaHVMSDVPelU1bVdyTFJTbWc",
+          "title": "Ligne P - Transilien",
+          "description": "Ligne P Transilien",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SN0EzVkU0a29sOUQ1UlZRclFCcUF3cm1rSmNXRm9kbFhlZU5yRXFHWHJfOTVOZTkzeVNQNUpaUTZwMU5EOFY4WklNVkxXaHVMSDVPelU1bVdyTFJTbWc?oc=5",
           "source": "Transilien",
           "sourceHost": "www.transilien.com",
           "publisherUrl": "https://www.transilien.com",
-          "publishedAt": "2006-12-12T02:29:25Z",
+          "publishedAt": "2021-04-14T13:14:41Z",
           "publisherDomainMatchesOfficial": true
         },
         {
@@ -864,17 +876,6 @@
           "sourceHost": "tracking.bonjour-ratp.fr",
           "publisherUrl": "https://tracking.bonjour-ratp.fr",
           "publishedAt": "2022-10-04T12:01:57Z",
-          "publisherDomainMatchesOfficial": true
-        },
-        {
-          "id": "CBMiQ0FVX3lxTE9xa3NDM3o4Rk5EZ2ZNbl9OeGtjY2lNZmREVkcwY2djNEZGQUFsOS1KVExiT3FkRGRaUkUteVhVTXBYOGc",
-          "title": "Plan de transport pour la nuit du Nouvel An - RATP",
-          "description": "Plan de transport pour la nuit du Nouvel An RATP",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9xa3NDM3o4Rk5EZ2ZNbl9OeGtjY2lNZmREVkcwY2djNEZGQUFsOS1KVExiT3FkRGRaUkUteVhVTXBYOGc?oc=5",
-          "source": "RATP",
-          "sourceHost": "www.ratp.fr",
-          "publisherUrl": "https://www.ratp.fr",
-          "publishedAt": "2026-12-29T08:00:00Z",
           "publisherDomainMatchesOfficial": true
         },
         {
@@ -934,7 +935,7 @@
         }
       ],
       "ok": true,
-      "checkedAt": "2027-01-01T23:28:35Z",
+      "checkedAt": "2027-01-02T03:39:15Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
@@ -950,7 +951,7 @@
           "source": "Libération",
           "sourceHost": "www.liberation.fr",
           "publisherUrl": "https://www.liberation.fr",
-          "publishedAt": "2027-01-01T22:55:15Z",
+          "publishedAt": "2027-01-02T01:55:17Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -998,17 +999,6 @@
           "publisherDomainMatchesOfficial": false
         },
         {
-          "id": "CBMioAFBVV95cUxNU1J2VmhpTjl0UGhIbW5YdldtZ0lsakNhNVZPS1RkdDVEVEt6LUw0RV9CSGFiRmlURndXVGd0TVlGMjVxSlp6QlpSLXUtcTlnQzV3TGRpZ0N5Q09pVFBkZUhmQzJDek43a2NsRWRoRXJnVWVhalFVNWNTNElFOW1Lb2hxZ2lYUWQwS1JXRlBabmxFaWotSmQwYmVqU09vM1lp",
-          "title": "Grève à l'Opéra de Paris : 15 représentations annulées, préavis jusqu'au 31 décembre - Arts in the City",
-          "description": "Grève à l'Opéra de Paris : 15 représentations annulées, préavis jusqu'au 31 décembre Arts in the City",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1J2VmhpTjl0UGhIbW5YdldtZ0lsakNhNVZPS1RkdDVEVEt6LUw0RV9CSGFiRmlURndXVGd0TVlGMjVxSlp6QlpSLXUtcTlnQzV3TGRpZ0N5Q09pVFBkZUhmQzJDek43a2NsRWRoRXJnVWVhalFVNWNTNElFOW1Lb2hxZ2lYUWQwS1JXRlBabmxFaWotSmQwYmVqU09vM1lp?oc=5",
-          "source": "Arts in the City",
-          "sourceHost": "www.arts-in-the-city.com",
-          "publisherUrl": "https://www.arts-in-the-city.com",
-          "publishedAt": "2026-12-31T10:04:00Z",
-          "publisherDomainMatchesOfficial": false
-        },
-        {
           "id": "CBMipwJBVV95cUxPX1U5Y25ULUJ5T21FVFF5Q0lzY2ZhTV9DcFVKcFB1VkhiZmZXUXpDZ1JZdjFDejVCWjFZdWFvZmtJYUR1ekJScGgtRG9XdmY2c2VveWg5N0dJQlFMSF80YkY3dlgtUGdPeF9KdEFwNzhvenZNOFB3cGFxU3Z2Z2dORE9McHIxdEdmUmFnOXdBOWxOai0wSWtyanFsT2x2aVJoUHJNSGdaWV9ibnNENkpZMV82NlFvREJUa1RhNU0wa2Fza2R1dkE5c2p6d2JDUGxsejNZSmlPbW11Yjhrd2NXR2xXdThlbEFaR2lVdWJZMTJnbmxvT0JjMkpkWEZybUhock80OVNJdlE1bW5UM0E3R0k3bGVZQmN5Zmh3dDlRcDNhUV9aaVBF",
           "title": "« Un risque ordinaire » : la garantie émeutes entrera en vigueur le 1er janvier 2027, vers une augmentation du prix des assurances - Le Parisien",
           "description": "« Un risque ordinaire » : la garantie émeutes entrera en vigueur le 1er janvier 2027, vers une augmentation du prix des assurances Le Parisien",
@@ -1017,6 +1007,17 @@
           "sourceHost": "www.leparisien.fr",
           "publisherUrl": "https://www.leparisien.fr",
           "publishedAt": "2026-12-31T05:02:00Z",
+          "publisherDomainMatchesOfficial": false
+        },
+        {
+          "id": "CBMioAFBVV95cUxNU1J2VmhpTjl0UGhIbW5YdldtZ0lsakNhNVZPS1RkdDVEVEt6LUw0RV9CSGFiRmlURndXVGd0TVlGMjVxSlp6QlpSLXUtcTlnQzV3TGRpZ0N5Q09pVFBkZUhmQzJDek43a2NsRWRoRXJnVWVhalFVNWNTNElFOW1Lb2hxZ2lYUWQwS1JXRlBabmxFaWotSmQwYmVqU09vM1lp",
+          "title": "Grève à l'Opéra de Paris : 15 représentations annulées, préavis jusqu'au 31 décembre - Arts in the City",
+          "description": "Grève à l'Opéra de Paris : 15 représentations annulées, préavis jusqu'au 31 décembre Arts in the City",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1J2VmhpTjl0UGhIbW5YdldtZ0lsakNhNVZPS1RkdDVEVEt6LUw0RV9CSGFiRmlURndXVGd0TVlGMjVxSlp6QlpSLXUtcTlnQzV3TGRpZ0N5Q09pVFBkZUhmQzJDek43a2NsRWRoRXJnVWVhalFVNWNTNElFOW1Lb2hxZ2lYUWQwS1JXRlBabmxFaWotSmQwYmVqU09vM1lp?oc=5",
+          "source": "Arts in the City",
+          "sourceHost": "www.arts-in-the-city.com",
+          "publisherUrl": "https://www.arts-in-the-city.com",
+          "publishedAt": "2026-12-31T10:04:00Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -1076,7 +1077,7 @@
         }
       ],
       "ok": true,
-      "checkedAt": "2027-01-01T23:28:35Z",
+      "checkedAt": "2027-01-02T03:39:16Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
@@ -1107,17 +1108,6 @@
           "publisherDomainMatchesOfficial": false
         },
         {
-          "id": "CBMixwFBVV95cUxPRkNTdTNwT3QxaEtDZXVRaXBhNWsxYW41WkRqdEtYd1hFQV81clZHeFI5Wnp2dHFwM2pyU3VwbnExZU1sekU4OHhwN3E4WHJtUElEQW40RHFnME5qSE5ucVJqRHNfSHdQclJXbFJzTXJ6ejlHWVNEUDVWUE81TGQ3WnMyQWhjeENIMmh5cUtKZFNwYms1R0VKX2RraHNpZVpjLUtrdkcxenhRWURwazBzcWFPZVhMemlKTFM2RXdrckdNYXRmbHZB",
-          "title": "Manifestation du samedi 19 décembre à Paris : quel parcours validé ? - Sortir à Paris",
-          "description": "Manifestation du samedi 19 décembre à Paris : quel parcours validé ? Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkNTdTNwT3QxaEtDZXVRaXBhNWsxYW41WkRqdEtYd1hFQV81clZHeFI5Wnp2dHFwM2pyU3VwbnExZU1sekU4OHhwN3E4WHJtUElEQW40RHFnME5qSE5ucVJqRHNfSHdQclJXbFJzTXJ6ejlHWVNEUDVWUE81TGQ3WnMyQWhjeENIMmh5cUtKZFNwYms1R0VKX2RraHNpZVpjLUtrdkcxenhRWURwazBzcWFPZVhMemlKTFM2RXdrckdNYXRmbHZB?oc=5",
-          "source": "Sortir à Paris",
-          "sourceHost": "www.sortiraparis.com",
-          "publisherUrl": "https://www.sortiraparis.com",
-          "publishedAt": "2026-12-18T08:00:00Z",
-          "publisherDomainMatchesOfficial": false
-        },
-        {
           "id": "CBMi2wFBVV95cUxNYWszLVBBaHBMSjA5Ty1hWHBnQkpqM0pQUFJEVDdWWFBUZ01uWDNrWEFwRGVjX2RLTWdtSUlGTTVuWEJyT3FSU0JPQTllWllUWjVnOVBGZTNJOWFVbTNHYTRFY3ZjVU5pRzhCdDVmY3VRYkpaNzZfWXJKT2Y3dnd3a1I4b202aUZBTVZmOUpnWktKbDBDY01xcGZjVVdmUFA5d193Snc0UkNzVU0wN2JvRUktYkVTUVlpUFdBcWVqLW9iRmMzVlBmXzRUOElzNm44dURLR2pCRXJNM28",
           "title": "Métro, RER : les perturbations cette semaine du 28 décembre 2026 au 3 janvier 2027 - Sortir à Paris",
           "description": "Métro, RER : les perturbations cette semaine du 28 décembre 2026 au 3 janvier 2027 Sortir à Paris",
@@ -1129,6 +1119,17 @@
           "publisherDomainMatchesOfficial": false
         },
         {
+          "id": "CBMiXEFVX3lxTFBMdHVNbXE1bFdYcWliNWJkSE0yR0RKYmJNRXQ1cDVWZmNvT1JLUlpDUVp5U2xIV3hiWlpHRjN1cXRScEdjMzZrV3dlVzFjX0ZUZnJNMjYtN0NRaVZK",
+          "title": "Manifestations du samedi 26 décembre 2026 : la carte des rendez-vous annoncés, villes et horaires - Les Voitures",
+          "description": "Manifestations du samedi 26 décembre 2026 : la carte des rendez-vous annoncés, villes et horaires Les Voitures",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMdHVNbXE1bFdYcWliNWJkSE0yR0RKYmJNRXQ1cDVWZmNvT1JLUlpDUVp5U2xIV3hiWlpHRjN1cXRScEdjMzZrV3dlVzFjX0ZUZnJNMjYtN0NRaVZK?oc=5",
+          "source": "Les Voitures",
+          "sourceHost": "lesvoitures.fr",
+          "publisherUrl": "https://lesvoitures.fr",
+          "publishedAt": "2026-12-26T08:00:00Z",
+          "publisherDomainMatchesOfficial": false
+        },
+        {
           "id": "CBMi4wFBVV95cUxQc1I5Nm9ISUpDZnkyb05uM3RzcDY4Q3RyekdRaFdlS2o0bVc1Qm1Hci1LSFA2UUUtMWttWjlLU2JjOThuZlhLU3U4T2MybERjeXhhVS1oSUNpX3lTVHEzR3EzOXZ6cm81ZlNSVXJJVjVNOEpvR0h0R3AtSTV5cW5xUUVJd1k0RkN1eU5VaFBHTXlJYUNJUUFBM000TnBKUm5NVWNnQXk5cUdBcnNRZ3NzWUQtSlFaNUVuZ0NmVlkwd2huZzl2MVdvYUxwdXByYWs5MGpMUzBuSUNXcndVRnp0VXNyMA",
           "title": "Défilé du Nouvel An lunaire à Paris 13e en 2027 : date et infos sur le cortège - Sortir à Paris",
           "description": "Défilé du Nouvel An lunaire à Paris 13e en 2027 : date et infos sur le cortège Sortir à Paris",
@@ -1137,6 +1138,17 @@
           "sourceHost": "www.sortiraparis.com",
           "publisherUrl": "https://www.sortiraparis.com",
           "publishedAt": "2026-12-31T08:00:00Z",
+          "publisherDomainMatchesOfficial": false
+        },
+        {
+          "id": "CBMixwFBVV95cUxPRkNTdTNwT3QxaEtDZXVRaXBhNWsxYW41WkRqdEtYd1hFQV81clZHeFI5Wnp2dHFwM2pyU3VwbnExZU1sekU4OHhwN3E4WHJtUElEQW40RHFnME5qSE5ucVJqRHNfSHdQclJXbFJzTXJ6ejlHWVNEUDVWUE81TGQ3WnMyQWhjeENIMmh5cUtKZFNwYms1R0VKX2RraHNpZVpjLUtrdkcxenhRWURwazBzcWFPZVhMemlKTFM2RXdrckdNYXRmbHZB",
+          "title": "Manifestation du samedi 19 décembre à Paris : quel parcours validé ? - Sortir à Paris",
+          "description": "Manifestation du samedi 19 décembre à Paris : quel parcours validé ? Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkNTdTNwT3QxaEtDZXVRaXBhNWsxYW41WkRqdEtYd1hFQV81clZHeFI5Wnp2dHFwM2pyU3VwbnExZU1sekU4OHhwN3E4WHJtUElEQW40RHFnME5qSE5ucVJqRHNfSHdQclJXbFJzTXJ6ejlHWVNEUDVWUE81TGQ3WnMyQWhjeENIMmh5cUtKZFNwYms1R0VKX2RraHNpZVpjLUtrdkcxenhRWURwazBzcWFPZVhMemlKTFM2RXdrckdNYXRmbHZB?oc=5",
+          "source": "Sortir à Paris",
+          "sourceHost": "www.sortiraparis.com",
+          "publisherUrl": "https://www.sortiraparis.com",
+          "publishedAt": "2026-12-18T08:00:00Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -1162,17 +1174,6 @@
           "publisherDomainMatchesOfficial": false
         },
         {
-          "id": "CBMivgFBVV95cUxOYmphaERLMVRuVGExOVpwZzBTSlB0Q1pxTmtfbUZrV3BjTTVSa2Z2Z09qemtDbHZSMWxUNzVvMnNzcVIyVnU0QXNBWVNjMVdseXVvaDZsY2s2cUZ3U3ZDck9mT1pfcG0zWk5TLXRBTFEyc1BGUnpoTUZpcjRzOHdwdDNpODI4UmJ5R2lmS0N4WWhxYnVMVDd3VWFJRm5ZbG9lX1dnVkZxWGJWMlRXUHRKZU03NkN6OXcxcWNDXzFR",
-          "title": "Manifestation du 10 novembre à Paris : le parcours autorisé - Sortir à Paris",
-          "description": "Manifestation du 10 novembre à Paris : le parcours autorisé Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmphaERLMVRuVGExOVpwZzBTSlB0Q1pxTmtfbUZrV3BjTTVSa2Z2Z09qemtDbHZSMWxUNzVvMnNzcVIyVnU0QXNBWVNjMVdseXVvaDZsY2s2cUZ3U3ZDck9mT1pfcG0zWk5TLXRBTFEyc1BGUnpoTUZpcjRzOHdwdDNpODI4UmJ5R2lmS0N4WWhxYnVMVDd3VWFJRm5ZbG9lX1dnVkZxWGJWMlRXUHRKZU03NkN6OXcxcWNDXzFR?oc=5",
-          "source": "Sortir à Paris",
-          "sourceHost": "www.sortiraparis.com",
-          "publisherUrl": "https://www.sortiraparis.com",
-          "publishedAt": "2026-11-09T08:00:00Z",
-          "publisherDomainMatchesOfficial": false
-        },
-        {
           "id": "CBMi1wFBVV95cUxPRHh1TlRJMHpadXZETV9PcWZfZDQ1M19KbzZwOVdSSlVQNXZYLUVNYXFGY29kR0tHX2N4SkVlUm9PRFNjeGw3dmJ5MW9PR1AtZGNBWndSdW5vNEQ4dkRJNWxxYWF0TjJ0cDBhN3NZYm9qa3FocGNKMC1oTW94SHVRS1NWejB6cGpjbjc5aWN5YUw5WE81bXBiaWcxcFZGV0Q3WXVsYW01UkNiazhCVmtEeVNHNlRId05aM0thQjg0UXpLVkJLTnRnSjRJVGRqM05hR3diYXg5RQ",
           "title": "Manifestation contre CNews à Paris ce samedi 12 décembre : le parcours dévoilé - Sortir à Paris",
           "description": "Manifestation contre CNews à Paris ce samedi 12 décembre : le parcours dévoilé Sortir à Paris",
@@ -1184,25 +1185,14 @@
           "publisherDomainMatchesOfficial": false
         },
         {
-          "id": "CBMiyAFBVV95cUxOb002TTV1Z3ZHS1BXRXA3WExUeEJpZFpQQXVndC02ZnBya19zakVKdE85d1JqRFBIcy1iOXZzQlgxeXdtdF9ib01GYk5YYXpCb25KSnBnb3pCWHo3aVgtZ0ZNU04xcTBVbmIzaWZtT3RPbllhT2E1TzdRalpmdXU0a3V3cUVwcnEwWjdLVktlY2V4OG8xMW5SQ190TmFvUXFUb2wxLXpvTkFHbUpFRWRPSXpQU1ZSSll5Yk5hNV80Z0hqUDk5UEQxTQ",
-          "title": "Manifestation du 14 novembre à Paris : le parcours validé ce samedi - Sortir à Paris",
-          "description": "Manifestation du 14 novembre à Paris : le parcours validé ce samedi Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb002TTV1Z3ZHS1BXRXA3WExUeEJpZFpQQXVndC02ZnBya19zakVKdE85d1JqRFBIcy1iOXZzQlgxeXdtdF9ib01GYk5YYXpCb25KSnBnb3pCWHo3aVgtZ0ZNU04xcTBVbmIzaWZtT3RPbllhT2E1TzdRalpmdXU0a3V3cUVwcnEwWjdLVktlY2V4OG8xMW5SQ190TmFvUXFUb2wxLXpvTkFHbUpFRWRPSXpQU1ZSSll5Yk5hNV80Z0hqUDk5UEQxTQ?oc=5",
+          "id": "CBMivgFBVV95cUxOYmphaERLMVRuVGExOVpwZzBTSlB0Q1pxTmtfbUZrV3BjTTVSa2Z2Z09qemtDbHZSMWxUNzVvMnNzcVIyVnU0QXNBWVNjMVdseXVvaDZsY2s2cUZ3U3ZDck9mT1pfcG0zWk5TLXRBTFEyc1BGUnpoTUZpcjRzOHdwdDNpODI4UmJ5R2lmS0N4WWhxYnVMVDd3VWFJRm5ZbG9lX1dnVkZxWGJWMlRXUHRKZU03NkN6OXcxcWNDXzFR",
+          "title": "Manifestation du 10 novembre à Paris : le parcours autorisé - Sortir à Paris",
+          "description": "Manifestation du 10 novembre à Paris : le parcours autorisé Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmphaERLMVRuVGExOVpwZzBTSlB0Q1pxTmtfbUZrV3BjTTVSa2Z2Z09qemtDbHZSMWxUNzVvMnNzcVIyVnU0QXNBWVNjMVdseXVvaDZsY2s2cUZ3U3ZDck9mT1pfcG0zWk5TLXRBTFEyc1BGUnpoTUZpcjRzOHdwdDNpODI4UmJ5R2lmS0N4WWhxYnVMVDd3VWFJRm5ZbG9lX1dnVkZxWGJWMlRXUHRKZU03NkN6OXcxcWNDXzFR?oc=5",
           "source": "Sortir à Paris",
           "sourceHost": "www.sortiraparis.com",
           "publisherUrl": "https://www.sortiraparis.com",
-          "publishedAt": "2026-11-14T08:00:00Z",
-          "publisherDomainMatchesOfficial": false
-        },
-        {
-          "id": "CBMi3gFBVV95cUxPUzJFVzBsSHZOX01EYjN0eU84VjVQRmVYN3NEdEVHZ0dueUlxeFAtZHo3aFdrVEZHeWdmckZ2czg5cTRYM0NRTGdINWZRVGdyUFJPb2NnMHlGQnc0eUtWZUViQ2hIZDNtYWNWUDFZX19JN1BIQzNZRzdlZ3NRYzRabHNxR1FKZ21Uci05RkpHa0p5ZVVhUkN2T0NmbFF2UVZpak5fRDliLVRWZE1jMXYxaklkTkxkNWk1YWtlcDBBLXBLMGRfb2VNbi1YSDl5SUUydlk3QmQ2WW1YTnZuVGc",
-          "title": "Manifestation du 24 octobre à Paris : parcours, nouvelles stations fermées, les infos - Sortir à Paris",
-          "description": "Manifestation du 24 octobre à Paris : parcours, nouvelles stations fermées, les infos Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUzJFVzBsSHZOX01EYjN0eU84VjVQRmVYN3NEdEVHZ0dueUlxeFAtZHo3aFdrVEZHeWdmckZ2czg5cTRYM0NRTGdINWZRVGdyUFJPb2NnMHlGQnc0eUtWZUViQ2hIZDNtYWNWUDFZX19JN1BIQzNZRzdlZ3NRYzRabHNxR1FKZ21Uci05RkpHa0p5ZVVhUkN2T0NmbFF2UVZpak5fRDliLVRWZE1jMXYxaklkTkxkNWk1YWtlcDBBLXBLMGRfb2VNbi1YSDl5SUUydlk3QmQ2WW1YTnZuVGc?oc=5",
-          "source": "Sortir à Paris",
-          "sourceHost": "www.sortiraparis.com",
-          "publisherUrl": "https://www.sortiraparis.com",
-          "publishedAt": "2026-10-24T07:00:00Z",
+          "publishedAt": "2026-11-09T08:00:00Z",
           "publisherDomainMatchesOfficial": false
         },
         {
@@ -1215,10 +1205,21 @@
           "publisherUrl": "https://www.sortiraparis.com",
           "publishedAt": "2026-10-31T07:00:00Z",
           "publisherDomainMatchesOfficial": false
+        },
+        {
+          "id": "CBMiyAFBVV95cUxOb002TTV1Z3ZHS1BXRXA3WExUeEJpZFpQQXVndC02ZnBya19zakVKdE85d1JqRFBIcy1iOXZzQlgxeXdtdF9ib01GYk5YYXpCb25KSnBnb3pCWHo3aVgtZ0ZNU04xcTBVbmIzaWZtT3RPbllhT2E1TzdRalpmdXU0a3V3cUVwcnEwWjdLVktlY2V4OG8xMW5SQ190TmFvUXFUb2wxLXpvTkFHbUpFRWRPSXpQU1ZSSll5Yk5hNV80Z0hqUDk5UEQxTQ",
+          "title": "Manifestation du 14 novembre à Paris : le parcours validé ce samedi - Sortir à Paris",
+          "description": "Manifestation du 14 novembre à Paris : le parcours validé ce samedi Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb002TTV1Z3ZHS1BXRXA3WExUeEJpZFpQQXVndC02ZnBya19zakVKdE85d1JqRFBIcy1iOXZzQlgxeXdtdF9ib01GYk5YYXpCb25KSnBnb3pCWHo3aVgtZ0ZNU04xcTBVbmIzaWZtT3RPbllhT2E1TzdRalpmdXU0a3V3cUVwcnEwWjdLVktlY2V4OG8xMW5SQ190TmFvUXFUb2wxLXpvTkFHbUpFRWRPSXpQU1ZSSll5Yk5hNV80Z0hqUDk5UEQxTQ?oc=5",
+          "source": "Sortir à Paris",
+          "sourceHost": "www.sortiraparis.com",
+          "publisherUrl": "https://www.sortiraparis.com",
+          "publishedAt": "2026-11-14T08:00:00Z",
+          "publisherDomainMatchesOfficial": false
         }
       ],
       "ok": true,
-      "checkedAt": "2027-01-01T23:28:36Z",
+      "checkedAt": "2027-01-02T03:39:16Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
@@ -1227,7 +1228,7 @@
       "label": "游行路线及集合信息",
       "items": [],
       "ok": true,
-      "checkedAt": "2027-01-01T23:28:36Z",
+      "checkedAt": "2027-01-02T03:39:16Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
@@ -1368,9 +1369,10 @@
           "publisherDomainMatchesOfficial": true
         }
       ],
-      "ok": true,
-      "checkedAt": "2027-01-01T23:28:36Z",
-      "error": "",
+      "ok": false,
+      "checkedAt": "2027-01-02T03:39:14Z",
+      "error": "此检索源本次刷新失败。列表保留最近一次成功结果，请查看其时间戳。（HTTPError）",
+      "lastSuccessAt": "2027-01-01T23:28:36Z",
       "transport": "Google News RSS search index; not a direct official alert feed"
     },
     {
@@ -1397,17 +1399,6 @@
           "sourceHost": "www.louvre.fr",
           "publisherUrl": "https://www.louvre.fr",
           "publishedAt": "2018-01-09T10:12:33Z",
-          "publisherDomainMatchesOfficial": true
-        },
-        {
-          "id": "CBMisgFBVV95cUxPQ1o3aWx6V0tudHB2NHc2aFNQMmY3UlY1MDlMTV9kay1DSWlrT2lzWDZhel9ZcGgxYkJUY0VPdnUzLTdtYTRkbU0xYUw5NGx1dm9hOEYxYzdxZ29URno4MkJxS3pGYmhiOWxUS2taLWFjVmlQNDFFRXFhZy1mMFBCSlk2RGVMd3VvM1dkWVJibEVFRHd0MF95dlNfcGRzdWdyZkZLR2xjc0JWbHE2NERFb0Jn",
-          "title": "Exposition Les arts décoratifs (1850-1890) · Galerie Nicole Dassault - Musée d'Orsay",
-          "description": "Exposition Les arts décoratifs (1850-1890) · Galerie Nicole Dassault Musée d'Orsay",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ1o3aWx6V0tudHB2NHc2aFNQMmY3UlY1MDlMTV9kay1DSWlrT2lzWDZhel9ZcGgxYkJUY0VPdnUzLTdtYTRkbU0xYUw5NGx1dm9hOEYxYzdxZ29URno4MkJxS3pGYmhiOWxUS2taLWFjVmlQNDFFRXFhZy1mMFBCSlk2RGVMd3VvM1dkWVJibEVFRHd0MF95dlNfcGRzdWdyZkZLR2xjc0JWbHE2NERFb0Jn?oc=5",
-          "source": "Musée d'Orsay",
-          "sourceHost": "www.musee-orsay.fr",
-          "publisherUrl": "https://www.musee-orsay.fr",
-          "publishedAt": "2026-12-01T08:00:00Z",
           "publisherDomainMatchesOfficial": true
         },
         {
@@ -1499,19 +1490,30 @@
           "publisherDomainMatchesOfficial": true
         },
         {
-          "id": "CBMiSEFVX3lxTE96TVlON0VxMXJGMDN1OWdET1R5d2IwOWZybFpQQ212MFA3RVZId2YyMU5WMlNCWnhnZFVwRk4xbVBhRHctNDFVcg",
-          "title": "Musée de l'Orangerie - Musée de l'Orangerie",
-          "description": "Musée de l'Orangerie Musée de l'Orangerie",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96TVlON0VxMXJGMDN1OWdET1R5d2IwOWZybFpQQ212MFA3RVZId2YyMU5WMlNCWnhnZFVwRk4xbVBhRHctNDFVcg?oc=5",
-          "source": "Musée de l'Orangerie",
-          "sourceHost": "www.musee-orangerie.fr",
-          "publisherUrl": "https://www.musee-orangerie.fr",
-          "publishedAt": "2018-11-14T13:24:49Z",
+          "id": "CBMilgFBVV95cUxNTGl5WGoyZzJzYTRydkl2eWJ3RG9VaHBzb1EyWmd3aWZnS0NiZjctX2IyY2hTTV9yNzk0YVZTeUNyWXFsa3Q0S3psRXBHSDFTN19XakdKTnJEeUZWMmVxZktJeHM5WEpxOFhtb2tOSl9fcmMybEdRZF9FLWxDM3QtdFdqcUF3bEpJZ18yTnRBaUZmdDF0YUE",
+          "title": "Acquisition · Coupe Hope de Jean-Valentin Morel - Musée d'Orsay",
+          "description": "Acquisition · Coupe Hope de Jean-Valentin Morel Musée d'Orsay",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGl5WGoyZzJzYTRydkl2eWJ3RG9VaHBzb1EyWmd3aWZnS0NiZjctX2IyY2hTTV9yNzk0YVZTeUNyWXFsa3Q0S3psRXBHSDFTN19XakdKTnJEeUZWMmVxZktJeHM5WEpxOFhtb2tOSl9fcmMybEdRZF9FLWxDM3QtdFdqcUF3bEpJZ18yTnRBaUZmdDF0YUE?oc=5",
+          "source": "Musée d'Orsay",
+          "sourceHost": "www.musee-orsay.fr",
+          "publisherUrl": "https://www.musee-orsay.fr",
+          "publishedAt": "2024-02-05T14:44:30Z",
+          "publisherDomainMatchesOfficial": true
+        },
+        {
+          "id": "CBMiVEFVX3lxTE0tbnJYcTFLQ01ISlVZUUluaWkyeGRfSkhQVEh5NXB4LW1nelNvVmpBZVJWTkpSQV9RRmItUUpST3dPOWw1WTB3SFRVMWNrNXV2aE42Vg",
+          "title": "L'actualité de la Tour Eiffel - La Tour Eiffel site OFFICIEL - La tour Eiffel",
+          "description": "L'actualité de la Tour Eiffel - La Tour Eiffel site OFFICIEL La tour Eiffel",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tbnJYcTFLQ01ISlVZUUluaWkyeGRfSkhQVEh5NXB4LW1nelNvVmpBZVJWTkpSQV9RRmItUUpST3dPOWw1WTB3SFRVMWNrNXV2aE42Vg?oc=5",
+          "source": "La tour Eiffel",
+          "sourceHost": "www.toureiffel.paris",
+          "publisherUrl": "https://www.toureiffel.paris",
+          "publishedAt": "2017-11-27T09:29:37Z",
           "publisherDomainMatchesOfficial": true
         }
       ],
       "ok": true,
-      "checkedAt": "2027-01-01T23:28:36Z",
+      "checkedAt": "2027-01-02T03:39:17Z",
       "error": "",
       "transport": "Google News RSS search index; not a direct official alert feed"
     }
@@ -1549,7 +1551,7 @@
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jNTlZMmhDNV85eEd6SU9maWdaSllOY1VtaDBjaHhrMFhoaGlocTZ6Y2dzcEhkS29hYjg2dE03anRHT3M2ekFfcVFJWUgtZG1kMmN1YU0tdUFTQQ?oc=5",
             "officialDomainMatch": false,
             "currentFeedSuccess": true,
-            "lastSuccessAt": "2027-01-01T23:28:35Z"
+            "lastSuccessAt": "2027-01-02T03:39:16Z"
           }
         ]
       },
@@ -1572,7 +1574,7 @@
           "publishedAt": "2026-12-28T08:00:00Z",
           "officialDomainMatch": false,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2027-01-01T23:28:35Z"
+          "lastSuccessAt": "2027-01-02T03:39:16Z"
         }
       ]
     },
@@ -1621,7 +1623,7 @@
           "publishedAt": "2026-12-31T12:13:00Z",
           "officialDomainMatch": false,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2027-01-01T23:28:35Z"
+          "lastSuccessAt": "2027-01-02T03:39:16Z"
         }
       ]
     },
@@ -1657,7 +1659,7 @@
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jNTlZMmhDNV85eEd6SU9maWdaSllOY1VtaDBjaHhrMFhoaGlocTZ6Y2dzcEhkS29hYjg2dE03anRHT3M2ekFfcVFJWUgtZG1kMmN1YU0tdUFTQQ?oc=5",
             "officialDomainMatch": false,
             "currentFeedSuccess": true,
-            "lastSuccessAt": "2027-01-01T23:28:35Z"
+            "lastSuccessAt": "2027-01-02T03:39:16Z"
           }
         ]
       },
@@ -1680,7 +1682,7 @@
           "publishedAt": "2026-12-31T12:13:00Z",
           "officialDomainMatch": false,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2027-01-01T23:28:35Z"
+          "lastSuccessAt": "2027-01-02T03:39:16Z"
         },
         {
           "title": "Manifestations, grèves et perturbations à Paris du 28 décembre 2026 au 3 janvier 2027 - Paris evous",
@@ -1689,7 +1691,7 @@
           "publishedAt": "2026-12-28T08:00:00Z",
           "officialDomainMatch": false,
           "currentFeedSuccess": true,
-          "lastSuccessAt": "2027-01-01T23:28:35Z"
+          "lastSuccessAt": "2027-01-02T03:39:16Z"
         }
       ]
     }
